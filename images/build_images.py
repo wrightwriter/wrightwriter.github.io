@@ -1,5 +1,6 @@
 import os
 import json
+import math
 import pathlib
 from pathlib import Path
 import sys
@@ -9,7 +10,9 @@ from PIL import Image
 sys.stdout.reconfigure(encoding='utf-8')
 
 
-THRESHOLD_PIXELS = 1_500_000
+THRESHOLD_PIXELS = 1_500_000      # PNGs above this get a JPEG thumb
+THUMB_TARGET_PIXELS = 4_000_000   # thumbs are shown fitted to the viewport, so keep them large
+THUMB_QUALITY = 90
 
 # Function to get dimensions for image or video
 def get_media_dimensions(media_path):
@@ -30,15 +33,20 @@ def generate_thumbnail(image_path, filename, width, height):
 
     if pixel_count > THRESHOLD_PIXELS:
         thumbnail_path = str(folder_path) + '/_thumb_' + os.path.splitext(filename)[0] + '.jpg'
-        if not Path(thumbnail_path).exists():
-            ratio = THRESHOLD_PIXELS / pixel_count
+        # Scale is per-axis, so take the sqrt of the pixel-count ratio.
+        scale = min(1.0, math.sqrt(THUMB_TARGET_PIXELS / pixel_count))
+        target_w = max(1, round(width * scale))
+        target_h = max(1, round(height * scale))
+        needs_build = True
+        if Path(thumbnail_path).exists():
+            with Image.open(thumbnail_path) as existing:
+                # Rebuild stale thumbs made by older, smaller settings.
+                needs_build = existing.width < target_w - 2 or existing.height < target_h - 2
+        if needs_build:
             img = Image.open(image_path)
             img = img.convert('RGB')
-            # print("w/h " + str(width) + " " + str(height))
-            # print("pixel count " + str(pixel_count))
-            # print("ratio " + str(ratio))
-            img.thumbnail((width * ratio, height * ratio))
-            img.save(thumbnail_path, format='JPEG')
+            img.thumbnail((target_w, target_h), getattr(Image, 'Resampling', Image).LANCZOS)
+            img.save(thumbnail_path, format='JPEG', quality=THUMB_QUALITY, optimize=True, progressive=True)
         else:
             print("--------------- THUMB ALREADY EXISTS")
         return thumbnail_path
@@ -68,7 +76,13 @@ def process_folders(root_folder):
                 media_path = os.path.join(root, file)
                 width, height = get_media_dimensions(media_path)
                 has_thumbnail = False
-                if file.lower().endswith('.png'):
+                lower = file.lower()
+                # PNGs above THRESHOLD_PIXELS get a JPEG thumb. JPEGs only when they're well above the
+                # thumb size; re-encoding a smaller JPEG wouldn't make it any lighter.
+                wants_thumb = lower.endswith('.png') or (
+                    lower.endswith(('.jpg', '.jpeg')) and width * height > THUMB_TARGET_PIXELS * 1.25
+                )
+                if wants_thumb:
                     if generate_thumbnail(media_path, file, width, height):
                         has_thumbnail = True
                 media_sizes[file] = {'width': width, 'height': height, 'has_thumb': has_thumbnail}

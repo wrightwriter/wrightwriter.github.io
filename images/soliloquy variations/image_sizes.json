@@ -1,0 +1,329 @@
+{
+    "media_sizes": {
+        "soliloquy_01.jpg": {
+            "width": 3814,
+            "height": 2089,
+            "has_thumb": true
+        },
+        "soliloquy_02.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_03.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_04.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_05.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_06.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_07.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_08.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_09.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_10.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_11.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_12.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_13.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_14.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_15.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_16.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_17.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_18.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_19.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_20.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_21.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_22.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_23.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_24.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_25.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_26.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_27.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_28.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_29.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_30.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_31.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_32.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_33.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_34.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_35.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_36.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_37.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_38.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_39.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_40.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_41.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_42.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_43.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_44.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_45.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_46.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_47.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_48.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_49.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_50.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_51.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_52.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_53.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_54.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_55.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_56.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_57.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_58.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_59.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_60.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_61.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_62.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_63.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_64.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        },
+        "soliloquy_65.jpg": {
+            "width": 3840,
+            "height": 2160,
+            "has_thumb": true
+        }
+    }
+}

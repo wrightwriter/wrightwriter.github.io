@@ -25,29 +25,34 @@
             "height": 1920,
             "has_thumb": true
         },
-        "1123-c.png": {
-            "width": 1920,
-            "height": 1920,
-            "has_thumb": true
-        },
         "1123-e.png": {
             "width": 1920,
             "height": 1080,
             "has_thumb": true
+        },
+        "1127-1.webp": {
+            "width": 952,
+            "height": 1280,
+            "has_thumb": false
         },
         "1129-pat-a.png": {
             "width": 2020,
             "height": 1280,
             "has_thumb": true
         },
+        "1129-pat-a.webp": {
+            "width": 2020,
+            "height": 1280,
+            "has_thumb": false
+        },
+        "1129-pat-b.webp": {
+            "width": 1143,
+            "height": 1536,
+            "has_thumb": false
+        },
         "1130-a.png": {
             "width": 1920,
             "height": 2580,
-            "has_thumb": true
-        },
-        "1130-b.png": {
-            "width": 1920,
-            "height": 2680,
             "has_thumb": true
         },
         "1131-a.png": {
@@ -63,12 +68,32 @@
         "1135-b (1).jpg": {
             "width": 1920,
             "height": 2780,
+            "has_thumb": true
+        },
+        "1135-b.webp": {
+            "width": 1060,
+            "height": 1536,
             "has_thumb": false
         },
         "1135-c.png": {
             "width": 1920,
             "height": 1080,
             "has_thumb": true
+        },
+        "1135-c.webp": {
+            "width": 1920,
+            "height": 1080,
+            "has_thumb": false
+        },
+        "1136-a.webp": {
+            "width": 1920,
+            "height": 1080,
+            "has_thumb": false
+        },
+        "1136-b.webp": {
+            "width": 1060,
+            "height": 1536,
+            "has_thumb": false
         },
         "1137-a.png": {
             "width": 1920,
@@ -100,9 +125,89 @@
             "height": 877,
             "has_thumb": false
         },
-        "unknown.png": {
-            "width": 386,
-            "height": 381,
+        "Clipboard Image (1).png": {
+            "width": 1144,
+            "height": 1208,
+            "has_thumb": false
+        },
+        "Clipboard Image (2).png": {
+            "width": 1106,
+            "height": 1173,
+            "has_thumb": false
+        },
+        "Clipboard Image (3).png": {
+            "width": 1254,
+            "height": 1205,
+            "has_thumb": true
+        },
+        "Clipboard Image (4).png": {
+            "width": 1296,
+            "height": 1268,
+            "has_thumb": true
+        },
+        "Clipboard Image (5).png": {
+            "width": 1100,
+            "height": 1139,
+            "has_thumb": false
+        },
+        "Clipboard Image (6).png": {
+            "width": 1139,
+            "height": 1168,
+            "has_thumb": false
+        },
+        "Clipboard Image (7).png": {
+            "width": 1210,
+            "height": 1217,
+            "has_thumb": false
+        },
+        "Clipboard Image (8).png": {
+            "width": 1205,
+            "height": 1156,
+            "has_thumb": false
+        },
+        "Clipboard Image (9).png": {
+            "width": 1280,
+            "height": 1269,
+            "has_thumb": true
+        },
+        "Clipboard Image.png": {
+            "width": 1141,
+            "height": 1093,
+            "has_thumb": false
+        },
+        "image.webp": {
+            "width": 772,
+            "height": 799,
+            "has_thumb": false
+        },
+        "mal1.png": {
+            "width": 1169,
+            "height": 1191,
+            "has_thumb": false
+        },
+        "mal2.png": {
+            "width": 1100,
+            "height": 1166,
+            "has_thumb": false
+        },
+        "mal3.png": {
+            "width": 1101,
+            "height": 1208,
+            "has_thumb": false
+        },
+        "mal4.png": {
+            "width": 1175,
+            "height": 1101,
+            "has_thumb": false
+        },
+        "unknown-1.webp": {
+            "width": 1007,
+            "height": 1536,
+            "has_thumb": false
+        },
+        "wt4exiywmr4vegl.webp": {
+            "width": 1155,
+            "height": 1536,
             "has_thumb": false
         }
     }
