@@ -31,6 +31,10 @@
 		"title": "xao 3s",
 		"link": "https://demozoo.org/graphics/394121/"
 	},
+	"exegfx_floating-heart-unit.png": {
+		"title": "floating heart unit",
+		"link": "https://demozoo.org/graphics/379811/"
+	},
 	"exegfx_hey-i-m-walkin-here.png": {
 		"title": "hey, I'm walkin here!",
 		"link": "https://demozoo.org/graphics/378330/"
@@ -50,10 +54,6 @@
 	"exegfx_grimothea-planipes.png": {
 		"title": "Grimothea Planipes",
 		"link": "https://demozoo.org/graphics/371219/"
-	},
-	"exegfx_autumn.png": {
-		"title": "Autumn",
-		"link": "https://demozoo.org/graphics/400479/"
 	},
 	"exegfx_blorbus.png": {
 		"title": "blorbus",
@@ -83,9 +83,9 @@
 		"title": "touch grass",
 		"link": "https://demozoo.org/graphics/356207/"
 	},
-	"exegfx_floating-heart-unit.png": {
-		"title": "floating heart unit",
-		"link": "https://demozoo.org/graphics/379811/"
+	"exegfx_autumn.png": {
+		"title": "Autumn",
+		"link": "https://demozoo.org/graphics/400479/"
 	},
 	"exegfx_balls-are-adjacent.png": {
 		"title": "balls are adjacent",
@@ -116,6 +116,15 @@
 		"title": "aetatis ∞",
 		"link": "https://demozoo.org/graphics/345828/"
 	},
+	"P0y3BNk6U271AAAAAElFTkSuQmCC.png": {
+		"hidden": true
+	},
+	"image (29).png": {
+		"hidden": true
+	},
+	"image (27).png": {
+		"hidden": true
+	},
 	"image__a.png": {
 		"hidden": true
 	},
@@ -132,6 +141,12 @@
 	"exegfx_maglah.jpg": {
 		"title": "maglah",
 		"link": "https://demozoo.org/graphics/358651/"
+	},
+	"FbBtUi9XoAEHFrV.jpg": {
+		"hidden": true
+	},
+	"FbPBBI7XkAIz10q.jpg": {
+		"hidden": true
 	},
 	"exegfx_sunakai.png": {
 		"title": "Sunakai",
