@@ -10674,7 +10674,7 @@ const { console: NavBar_svelte_console_1 } = globals;
 const NavBar_svelte_file = "src\\components\\utils\\NavBar.svelte";
 
 function NavBar_svelte_add_css(target) {
-	append_styles(target, "svelte-1uvbuzc", "#bar.svelte-1uvbuzc.svelte-1uvbuzc{width:100%;margin-top:1rem;margin-bottom:1rem;display:flex;flex-wrap:wrap}#bar.svelte-1uvbuzc #bar-left.svelte-1uvbuzc{display:flex;flex-direction:column}#bar.svelte-1uvbuzc #bar-left #logo-container.svelte-1uvbuzc{margin-top:1.25rem}#bar.svelte-1uvbuzc mark.svelte-1uvbuzc{background:var(--accent-dark)}#bar.svelte-1uvbuzc .logo.logo-behind.svelte-1uvbuzc{position:absolute}#bar.svelte-1uvbuzc .logo.svelte-1uvbuzc{font-size:4rem;margin-left:0;height:fit-content;text-decoration:none}#bar.svelte-1uvbuzc .logo.hovered.svelte-1uvbuzc{color:var(--accent-dark) !important}@keyframes svelte-1uvbuzc-distort1{0%{transform:translate(0.5rem, 0.5rem)}12.5%{transform:translate(0.5rem, 0rem)}25%{transform:translate(0.5rem, 1.5rem)}37.5%{transform:translate(0rem, 0.5rem)}50%{transform:translate(0.5rem, 0.5rem)}62.5%{transform:translate(0.5rem, 0rem)}75%{transform:translate(0.5rem, 0.5rem)}87.5%{transform:translate(0rem, 0.5rem)}100%{transform:translate(1.5rem, 0.5rem)}}@keyframes svelte-1uvbuzc-distort2{0%{transform:translate(0.5rem, 0.5rem)}12.5%{transform:translate(0rem, 0.5rem)}25%{transform:translate(1.5rem, 0.5rem)}37.5%{transform:translate(1.5rem, 0rem)}50%{transform:translate(1.5rem, 0.5rem)}62.5%{transform:translate(0rem, 1.5rem)}75%{transform:translate(0.5rem, 0.5rem)}87.5%{transform:translate(0.5rem, 0rem)}100%{transform:translate(0.5rem, 0.5rem)}}@keyframes svelte-1uvbuzc-glitch-anim3{0%{clip:rect(0.7rem, 9999px, 2.5rem, 0);transform-origin:center}2%{clip:rect(0.4rem, 9999px, 2.5rem, 0);transform-origin:center}4%{clip:rect(0.8rem, 9999px, 2rem, 0);transform-origin:center}6%{clip:rect(1.2rem, 9999px, 5rem, 0);transform-origin:center}8%{clip:rect(0.5rem, 9999px, 4.5rem, 0);transform-origin:center}10%{clip:rect(0.2rem, 9999px, 0.5rem, 0);transform-origin:center}12%{clip:rect(2.5rem, 9999px, 1rem, 0);transform-origin:center}14%{clip:rect(1.6rem, 9999px, 3rem, 0);transform-origin:center}16%{clip:rect(2.3rem, 9999px, 0.5rem, 0);transform-origin:center}18%{clip:rect(2.8rem, 9999px, 3.5rem, 0);transform-origin:center}20%{clip:rect(2.3rem, 9999px, 4.5rem, 0);transform-origin:center}22%{clip:rect(2.9rem, 9999px, 2rem, 0);transform-origin:center}24%{clip:rect(0.4rem, 9999px, 4rem, 0);transform-origin:center}26%{clip:rect(1.2rem, 9999px, 3rem, 0);transform-origin:center}28%{clip:rect(0.1rem, 9999px, 2rem, 0);transform-origin:center}30%{clip:rect(3.6rem, 9999px, 4rem, 0);transform-origin:center}32%{clip:rect(3.7rem, 9999px, 4rem, 0);transform-origin:center}34%{clip:rect(2.5rem, 9999px, 2rem, 0);transform-origin:center}36%{clip:rect(1.8rem, 9999px, 4.5rem, 0);transform-origin:center}38%{clip:rect(2.5rem, 9999px, 3rem, 0);transform-origin:center}40%{clip:rect(4rem, 9999px, 1rem, 0);transform-origin:center}42%{clip:rect(2.2rem, 9999px, 1.5rem, 0);transform-origin:center}44%{clip:rect(0.8rem, 9999px, 2rem, 0);transform-origin:center}46%{clip:rect(3.1rem, 9999px, 5rem, 0);transform-origin:center}48%{clip:rect(4rem, 9999px, 5rem, 0);transform-origin:center}50%{clip:rect(3.9rem, 9999px, 4rem, 0);transform-origin:center}52%{clip:rect(2.4rem, 9999px, 1.5rem, 0);transform-origin:center}54%{clip:rect(1.5rem, 9999px, 3rem, 0);transform-origin:center}56%{clip:rect(0.3rem, 9999px, 1.5rem, 0);transform-origin:center}58%{clip:rect(0.6rem, 9999px, 3.5rem, 0);transform-origin:center}60%{clip:rect(0.5rem, 9999px, 3.5rem, 0);transform-origin:center}62%{clip:rect(1.6rem, 9999px, 4rem, 0);transform-origin:center}64%{clip:rect(2.9rem, 9999px, 2.5rem, 0);transform-origin:center}66%{clip:rect(1.1rem, 9999px, 5rem, 0);transform-origin:center}68%{clip:rect(1.7rem, 9999px, 3.5rem, 0);transform-origin:center}70%{clip:rect(2rem, 9999px, 0.5rem, 0);transform-origin:center}72%{clip:rect(2.6rem, 9999px, 2.5rem, 0);transform-origin:center}74%{clip:rect(1.7rem, 9999px, 4.5rem, 0);transform-origin:center}76%{clip:rect(3.5rem, 9999px, 4rem, 0);transform-origin:center}78%{clip:rect(1.4rem, 9999px, 3.5rem, 0);transform-origin:center}80%{clip:rect(2.1rem, 9999px, 1.5rem, 0);transform-origin:center}82%{clip:rect(3.3rem, 9999px, 3rem, 0);transform-origin:center}84%{clip:rect(3.2rem, 9999px, 2rem, 0);transform-origin:center}86%{clip:rect(3.7rem, 9999px, 4rem, 0);transform-origin:center}88%{clip:rect(3.4rem, 9999px, 1.5rem, 0);transform-origin:center}90%{clip:rect(0.9rem, 9999px, 1.5rem, 0);transform-origin:center}92%{clip:rect(2.9rem, 9999px, 2.5rem, 0);transform-origin:center}94%{clip:rect(3rem, 9999px, 2rem, 0);transform-origin:center}96%{clip:rect(0.3rem, 9999px, 3rem, 0);transform-origin:center}98%{clip:rect(0.9rem, 9999px, 2rem, 0);transform-origin:center}}@keyframes svelte-1uvbuzc-cooool{0%{color:pink !important}2%{color:pink !important}4%{color:pink !important}6%{color:pink !important}8%{color:pink !important}10%{color:pink !important}12%{color:pink !important}14%{color:pink !important}16%{color:pink !important}18%{color:pink !important}20%{color:pink !important}22%{color:pink !important}24%{color:pink !important}26%{color:pink !important}28%{color:pink !important}30%{color:pink !important}32%{color:pink !important}34%{color:pink !important}36%{color:pink !important}38%{color:pink !important}40%{color:pink !important}42%{color:pink !important}44%{color:pink !important}46%{color:pink !important}48%{color:pink !important}50%{color:pink !important}52%{color:pink !important}54%{color:pink !important}56%{color:pink !important}58%{color:pink !important}60%{color:pink !important}62%{color:pink !important}64%{color:pink !important}66%{color:pink !important}68%{color:pink !important}70%{color:pink !important}72%{color:pink !important}74%{color:pink !important}76%{color:pink !important}78%{color:pink !important}80%{color:pink !important}82%{color:pink !important}84%{color:pink !important}86%{color:pink !important}88%{color:pink !important}90%{color:pink !important}92%{color:pink !important}94%{color:pink !important}96%{color:pink !important}98%{color:pink !important}}#bar.svelte-1uvbuzc .logo.hovered.hover-effect-0.svelte-1uvbuzc{animation:svelte-1uvbuzc-glitch-anim3 10s infinite linear alternate-reverse}#bar.svelte-1uvbuzc .logo.hovered.hover-effect-0.logo-behind-a.svelte-1uvbuzc{color:#ff5500 !important;animation:svelte-1uvbuzc-distort1 300ms linear infinite, svelte-1uvbuzc-glitch-anim3 5s infinite linear alternate-reverse, svelte-1uvbuzc-cooool 5s infinite linear alternate-reverse}#bar.svelte-1uvbuzc .logo.hovered.hover-effect-0.logo-behind-b.svelte-1uvbuzc{color:#450f8b !important;animation:svelte-1uvbuzc-distort2 300ms linear infinite, svelte-1uvbuzc-glitch-anim3 3s infinite linear alternate-reverse}#bar.svelte-1uvbuzc .logo.hover-effect-1.svelte-1uvbuzc{animation:svelte-1uvbuzc-glitch-skew 1s infinite linear alternate-reverse}@keyframes svelte-1uvbuzc-glitch-anim{0%{clip:rect(0.1rem, 9999px, 4.5rem, 0);transform:skew(8.3deg);z-index:1}2%{clip:rect(3.4rem, 9999px, 3.5rem, 0);transform:skew(6.4deg);z-index:3}4%{clip:rect(3.6rem, 9999px, 0.5rem, 0);transform:skew(6.5deg);z-index:3}6%{clip:rect(2.9rem, 9999px, 2.5rem, 0);transform:skew(8.5deg);z-index:3}8%{clip:rect(3.1rem, 9999px, 2rem, 0);transform:skew(0.8deg);z-index:3}10%{clip:rect(1rem, 9999px, 2rem, 0);transform:skew(8.6deg);z-index:2}12%{clip:rect(2.3rem, 9999px, 5rem, 0);transform:skew(3.9deg);z-index:2}14%{clip:rect(0.2rem, 9999px, 0.5rem, 0);transform:skew(0.9deg);z-index:2}16%{clip:rect(3.9rem, 9999px, 3.5rem, 0);transform:skew(4.3deg);z-index:1}18%{clip:rect(1.8rem, 9999px, 2rem, 0);transform:skew(3.1deg);z-index:4}20%{clip:rect(0.1rem, 9999px, 3.5rem, 0);transform:skew(3.4deg);z-index:2}22%{clip:rect(2.9rem, 9999px, 2.5rem, 0);transform:skew(6.2deg);z-index:2}24%{clip:rect(3.1rem, 9999px, 3.5rem, 0);transform:skew(3.9deg);z-index:4}26%{clip:rect(1.8rem, 9999px, 1.5rem, 0);transform:skew(7.1deg);z-index:2}28%{clip:rect(4rem, 9999px, 3.5rem, 0);transform:skew(0.9deg);z-index:1}30%{clip:rect(2.4rem, 9999px, 4rem, 0);transform:skew(2.1deg);z-index:4}32%{clip:rect(1.6rem, 9999px, 1rem, 0);transform:skew(0.5deg);z-index:4}34%{clip:rect(2.8rem, 9999px, 1.5rem, 0);transform:skew(5.7deg);z-index:2}36%{clip:rect(2.3rem, 9999px, 0.5rem, 0);transform:skew(5.3deg);z-index:2}38%{clip:rect(0.1rem, 9999px, 2.5rem, 0);transform:skew(0.3deg);z-index:3}40%{clip:rect(3.2rem, 9999px, 3.5rem, 0);transform:skew(9.5deg);z-index:2}42%{clip:rect(3.1rem, 9999px, 3.5rem, 0);transform:skew(4.6deg);z-index:3}44%{clip:rect(3.8rem, 9999px, 3.5rem, 0);transform:skew(2.1deg);z-index:1}46%{clip:rect(2.6rem, 9999px, 5rem, 0);transform:skew(7.9deg);z-index:2}48%{clip:rect(1.7rem, 9999px, 2.5rem, 0);transform:skew(1.3deg);z-index:4}50%{clip:rect(0.5rem, 9999px, 1rem, 0);transform:skew(8deg);z-index:3}52%{clip:rect(3.2rem, 9999px, 3.5rem, 0);transform:skew(7.3deg);z-index:1}54%{clip:rect(3.4rem, 9999px, 3.5rem, 0);transform:skew(0.4deg);z-index:1}56%{clip:rect(3.1rem, 9999px, 2.5rem, 0);transform:skew(2.9deg);z-index:1}58%{clip:rect(0.4rem, 9999px, 1.5rem, 0);transform:skew(2.4deg);z-index:2}60%{clip:rect(2.1rem, 9999px, 4rem, 0);transform:skew(4.5deg);z-index:2}62%{clip:rect(3.5rem, 9999px, 2.5rem, 0);transform:skew(4.8deg);z-index:3}64%{clip:rect(3rem, 9999px, 3rem, 0);transform:skew(2.3deg);z-index:4}66%{clip:rect(2.9rem, 9999px, 0.5rem, 0);transform:skew(0.6deg);z-index:4}68%{clip:rect(0.6rem, 9999px, 0.5rem, 0);transform:skew(8.9deg);z-index:3}70%{clip:rect(1.1rem, 9999px, 2.5rem, 0);transform:skew(4.6deg);z-index:1}72%{clip:rect(1.4rem, 9999px, 1.5rem, 0);transform:skew(4deg);z-index:3}74%{clip:rect(3.9rem, 9999px, 4rem, 0);transform:skew(3.4deg);z-index:4}76%{clip:rect(0.5rem, 9999px, 2.5rem, 0);transform:skew(1.3deg);z-index:3}78%{clip:rect(3rem, 9999px, 2rem, 0);transform:skew(1.1deg);z-index:4}80%{clip:rect(1.3rem, 9999px, 1.5rem, 0);transform:skew(2.5deg);z-index:1}82%{clip:rect(3.6rem, 9999px, 1.5rem, 0);transform:skew(3.2deg);z-index:1}84%{clip:rect(0.4rem, 9999px, 1rem, 0);transform:skew(0.1deg);z-index:4}86%{clip:rect(0.7rem, 9999px, 0.5rem, 0);transform:skew(5.4deg);z-index:4}88%{clip:rect(2.6rem, 9999px, 2rem, 0);transform:skew(9.4deg);z-index:2}90%{clip:rect(2.6rem, 9999px, 4.5rem, 0);transform:skew(4.1deg);z-index:4}92%{clip:rect(3.8rem, 9999px, 5rem, 0);transform:skew(7.7deg);z-index:2}94%{clip:rect(0.7rem, 9999px, 2.5rem, 0);transform:skew(0.4deg);z-index:2}96%{clip:rect(1.1rem, 9999px, 0.5rem, 0);transform:skew(5.9deg);z-index:3}98%{clip:rect(0.2rem, 9999px, 3.5rem, 0);transform:skew(5.6deg);z-index:2}}@keyframes svelte-1uvbuzc-glitch-anim2{0%{clip:rect(0.14rem, 99999px, 5.4rem, 0)}0.6666666667%{clip:rect(0.1rem, 99999px, 6.1rem, 0)}1.3333333333%{clip:rect(0.06rem, 99999px, 5.3rem, 0)}2%{clip:rect(0.18rem, 99999px, 6.6rem, 0)}2.6666666667%{clip:rect(0.04rem, 99999px, 1.1rem, 0)}3.3333333333%{clip:rect(0.12rem, 99999px, 9.5rem, 0)}4%{clip:rect(0.14rem, 99999px, 9.5rem, 0)}4.6666666667%{clip:rect(0.2rem, 99999px, 6.3rem, 0)}5.3333333333%{clip:rect(0.1rem, 99999px, 9.9rem, 0)}6%{clip:rect(0.04rem, 99999px, 5.2rem, 0)}6.6666666667%{clip:rect(0.2rem, 99999px, 0.2rem, 0)}7.3333333333%{clip:rect(0.2rem, 99999px, 5.7rem, 0)}8%{clip:rect(0.16rem, 99999px, 0.6rem, 0)}8.6666666667%{clip:rect(0.04rem, 99999px, 2.7rem, 0)}9.3333333333%{clip:rect(0.14rem, 99999px, 2rem, 0)}10%{clip:rect(0.04rem, 99999px, 6.2rem, 0)}10.6666666667%{clip:rect(0.1rem, 99999px, 5.2rem, 0)}11.3333333333%{clip:rect(0.2rem, 99999px, 8.5rem, 0)}12%{clip:rect(0.14rem, 99999px, 1.3rem, 0)}12.6666666667%{clip:rect(0.14rem, 99999px, 7.7rem, 0)}13.3333333333%{clip:rect(0.2rem, 99999px, 6.9rem, 0)}14%{clip:rect(0.08rem, 99999px, 1.3rem, 0)}14.6666666667%{clip:rect(0.06rem, 99999px, 5.2rem, 0)}15.3333333333%{clip:rect(0.14rem, 99999px, 4.8rem, 0)}16%{clip:rect(0.02rem, 99999px, 4.8rem, 0)}16.6666666667%{clip:rect(0.02rem, 99999px, 5.6rem, 0)}17.3333333333%{clip:rect(0.12rem, 99999px, 6.6rem, 0)}18%{clip:rect(0.02rem, 99999px, 4.9rem, 0)}18.6666666667%{clip:rect(0.12rem, 99999px, 8.6rem, 0)}19.3333333333%{clip:rect(0.06rem, 99999px, 5.2rem, 0)}20%{clip:rect(0.12rem, 99999px, 10rem, 0)}20.6666666667%{clip:rect(0.16rem, 99999px, 9.2rem, 0)}21.3333333333%{clip:rect(0.1rem, 99999px, 1.9rem, 0)}22%{clip:rect(0.16rem, 99999px, 4.2rem, 0)}22.6666666667%{clip:rect(0.08rem, 99999px, 4.2rem, 0)}23.3333333333%{clip:rect(0.14rem, 99999px, 9.9rem, 0)}24%{clip:rect(0.16rem, 99999px, 3.3rem, 0)}24.6666666667%{clip:rect(0.06rem, 99999px, 2.5rem, 0)}25.3333333333%{clip:rect(0.1rem, 99999px, 9rem, 0)}26%{clip:rect(0.16rem, 99999px, 9.4rem, 0)}26.6666666667%{clip:rect(0.2rem, 99999px, 5.5rem, 0)}27.3333333333%{clip:rect(0.16rem, 99999px, 2.3rem, 0)}28%{clip:rect(0.08rem, 99999px, 2.3rem, 0)}28.6666666667%{clip:rect(0.12rem, 99999px, 9.6rem, 0)}29.3333333333%{clip:rect(0.1rem, 99999px, 3.7rem, 0)}30%{clip:rect(0.12rem, 99999px, 7rem, 0)}30.6666666667%{clip:rect(0.08rem, 99999px, 7rem, 0)}31.3333333333%{clip:rect(0.02rem, 99999px, 3.7rem, 0)}32%{clip:rect(0.06rem, 99999px, 8.6rem, 0)}32.6666666667%{clip:rect(0.12rem, 99999px, 6.5rem, 0)}33.3333333333%{clip:rect(0.1rem, 99999px, 2.6rem, 0)}34%{clip:rect(0.2rem, 99999px, 6.8rem, 0)}34.6666666667%{clip:rect(0.18rem, 99999px, 2.1rem, 0)}35.3333333333%{clip:rect(0.02rem, 99999px, 1.7rem, 0)}36%{clip:rect(0.02rem, 99999px, 7.6rem, 0)}36.6666666667%{clip:rect(0.16rem, 99999px, 6.6rem, 0)}37.3333333333%{clip:rect(0.04rem, 99999px, 3.9rem, 0)}38%{clip:rect(0.04rem, 99999px, 3.8rem, 0)}38.6666666667%{clip:rect(0.08rem, 99999px, 2.5rem, 0)}39.3333333333%{clip:rect(0.08rem, 99999px, 7.3rem, 0)}40%{clip:rect(0.18rem, 99999px, 3.5rem, 0)}40.6666666667%{clip:rect(0.08rem, 99999px, 3.1rem, 0)}41.3333333333%{clip:rect(0.16rem, 99999px, 5.5rem, 0)}42%{clip:rect(0.2rem, 99999px, 3.2rem, 0)}42.6666666667%{clip:rect(0.02rem, 99999px, 6.8rem, 0)}43.3333333333%{clip:rect(0.1rem, 99999px, 8.5rem, 0)}44%{clip:rect(0.08rem, 99999px, 9.3rem, 0)}44.6666666667%{clip:rect(0.08rem, 99999px, 5.5rem, 0)}45.3333333333%{clip:rect(0.06rem, 99999px, 7rem, 0)}46%{clip:rect(0.1rem, 99999px, 1.1rem, 0)}46.6666666667%{clip:rect(0.02rem, 99999px, 5.5rem, 0)}47.3333333333%{clip:rect(0.08rem, 99999px, 7.6rem, 0)}48%{clip:rect(0.14rem, 99999px, 4.8rem, 0)}48.6666666667%{clip:rect(0.18rem, 99999px, 7.4rem, 0)}49.3333333333%{clip:rect(0.08rem, 99999px, 5.5rem, 0)}50%{clip:rect(0.16rem, 99999px, 2.4rem, 0)}50.6666666667%{clip:rect(0.06rem, 99999px, 1.7rem, 0)}51.3333333333%{clip:rect(0.18rem, 99999px, 7.9rem, 0)}52%{clip:rect(0.18rem, 99999px, 7.5rem, 0)}52.6666666667%{clip:rect(0.1rem, 99999px, 7.6rem, 0)}53.3333333333%{clip:rect(0.06rem, 99999px, 3.6rem, 0)}54%{clip:rect(0.02rem, 99999px, 2.9rem, 0)}54.6666666667%{clip:rect(0.06rem, 99999px, 4.7rem, 0)}55.3333333333%{clip:rect(0.04rem, 99999px, 0.7rem, 0)}56%{clip:rect(0.06rem, 99999px, 6.3rem, 0)}56.6666666667%{clip:rect(0.08rem, 99999px, 8.7rem, 0)}57.3333333333%{clip:rect(0.14rem, 99999px, 9.5rem, 0)}58%{clip:rect(0.12rem, 99999px, 3.1rem, 0)}58.6666666667%{clip:rect(0.06rem, 99999px, 7.8rem, 0)}59.3333333333%{clip:rect(0.04rem, 99999px, 5.6rem, 0)}60%{clip:rect(0.2rem, 99999px, 6.8rem, 0)}60.6666666667%{clip:rect(0.16rem, 99999px, 7.2rem, 0)}61.3333333333%{clip:rect(0.18rem, 99999px, 0.2rem, 0)}62%{clip:rect(0.12rem, 99999px, 5.8rem, 0)}62.6666666667%{clip:rect(0.16rem, 99999px, 5rem, 0)}63.3333333333%{clip:rect(0.08rem, 99999px, 5.2rem, 0)}64%{clip:rect(0.18rem, 99999px, 4.9rem, 0)}64.6666666667%{clip:rect(0.02rem, 99999px, 7.4rem, 0)}65.3333333333%{clip:rect(0.2rem, 99999px, 0.1rem, 0)}66%{clip:rect(0.12rem, 99999px, 7.8rem, 0)}66.6666666667%{clip:rect(0.08rem, 99999px, 2.2rem, 0)}67.3333333333%{clip:rect(0.2rem, 99999px, 3.6rem, 0)}68%{clip:rect(0.1rem, 99999px, 0.9rem, 0)}68.6666666667%{clip:rect(0.1rem, 99999px, 7.2rem, 0)}69.3333333333%{clip:rect(0.02rem, 99999px, 2.6rem, 0)}70%{clip:rect(0.02rem, 99999px, 2.7rem, 0)}70.6666666667%{clip:rect(0.06rem, 99999px, 7.6rem, 0)}71.3333333333%{clip:rect(0.18rem, 99999px, 4.7rem, 0)}72%{clip:rect(0.16rem, 99999px, 0.7rem, 0)}72.6666666667%{clip:rect(0.08rem, 99999px, 4.5rem, 0)}73.3333333333%{clip:rect(0.14rem, 99999px, 6.9rem, 0)}74%{clip:rect(0.08rem, 99999px, 1.6rem, 0)}74.6666666667%{clip:rect(0.08rem, 99999px, 0.3rem, 0)}75.3333333333%{clip:rect(0.12rem, 99999px, 0.5rem, 0)}76%{clip:rect(0.18rem, 99999px, 7.3rem, 0)}76.6666666667%{clip:rect(0.14rem, 99999px, 1.8rem, 0)}77.3333333333%{clip:rect(0.06rem, 99999px, 4.2rem, 0)}78%{clip:rect(0.02rem, 99999px, 0.2rem, 0)}78.6666666667%{clip:rect(0.14rem, 99999px, 9.3rem, 0)}79.3333333333%{clip:rect(0.14rem, 99999px, 2.9rem, 0)}80%{clip:rect(0.06rem, 99999px, 1.9rem, 0)}80.6666666667%{clip:rect(0.18rem, 99999px, 4.8rem, 0)}81.3333333333%{clip:rect(0.16rem, 99999px, 9.6rem, 0)}82%{clip:rect(0.02rem, 99999px, 5.5rem, 0)}82.6666666667%{clip:rect(0.1rem, 99999px, 2.5rem, 0)}83.3333333333%{clip:rect(0.06rem, 99999px, 2.3rem, 0)}84%{clip:rect(0.18rem, 99999px, 0.1rem, 0)}84.6666666667%{clip:rect(0.2rem, 99999px, 3.2rem, 0)}85.3333333333%{clip:rect(0.14rem, 99999px, 3.8rem, 0)}86%{clip:rect(0.2rem, 99999px, 5.2rem, 0)}86.6666666667%{clip:rect(0.02rem, 99999px, 1.8rem, 0)}87.3333333333%{clip:rect(0.16rem, 99999px, 0.8rem, 0)}88%{clip:rect(0.14rem, 99999px, 7.1rem, 0)}88.6666666667%{clip:rect(0.04rem, 99999px, 4.7rem, 0)}89.3333333333%{clip:rect(0.04rem, 99999px, 3.6rem, 0)}90%{clip:rect(0.02rem, 99999px, 0.5rem, 0)}90.6666666667%{clip:rect(0.1rem, 99999px, 2.7rem, 0)}91.3333333333%{clip:rect(0.14rem, 99999px, 2rem, 0)}92%{clip:rect(0.08rem, 99999px, 7.3rem, 0)}92.6666666667%{clip:rect(0.12rem, 99999px, 5.3rem, 0)}93.3333333333%{clip:rect(0.12rem, 99999px, 10rem, 0)}94%{clip:rect(0.18rem, 99999px, 1.2rem, 0)}94.6666666667%{clip:rect(0.2rem, 99999px, 9rem, 0)}95.3333333333%{clip:rect(0.16rem, 99999px, 2.5rem, 0)}96%{clip:rect(0.18rem, 99999px, 5.6rem, 0)}96.6666666667%{clip:rect(0.18rem, 99999px, 6.8rem, 0)}97.3333333333%{clip:rect(0.02rem, 99999px, 3.5rem, 0)}98%{clip:rect(0.1rem, 99999px, 2.3rem, 0)}98.6666666667%{clip:rect(0.2rem, 99999px, 3.6rem, 0)}99.3333333333%{clip:rect(0.12rem, 99999px, 2.7rem, 0)}}@keyframes svelte-1uvbuzc-glitch-skew{0%{transform:skew(1deg)}10%{transform:skew(0deg)}20%{transform:skew(0deg)}30%{transform:skew(-1deg)}40%{transform:skew(2deg)}50%{transform:skew(-2deg)}60%{transform:skew(2deg)}70%{transform:skew(2deg)}80%{transform:skew(1deg)}90%{transform:skew(-2deg)}}#bar.svelte-1uvbuzc .logo.hover-effect-1.logo-behind-a.svelte-1uvbuzc{color:var(--accent-light);transform:translateX(-0.5rem);color:#ff5500 !important;text-shadow:-2px 0 #ff5500, 2px 2px #ff5500;clip:rect(44px, 450px, 56px, 0);animation:svelte-1uvbuzc-glitch-anim2 5s infinite linear alternate-reverse}#bar.svelte-1uvbuzc .logo.hover-effect-1.logo-behind-b.svelte-1uvbuzc{color:#bfcc2e !important;z-index:1;transform:translateX(0.2rem);text-shadow:-2px 0 #450f8b;clip:rect(44px, 450px, 56px, 0);animation:svelte-1uvbuzc-glitch-anim 5s infinite linear alternate-reverse}#bar.svelte-1uvbuzc .logo.logo-behind.svelte-1uvbuzc{width:0px;height:0px;overflow:visible}#bar.svelte-1uvbuzc .logo.logo-behind.svelte-1uvbuzc:not(.hovered){display:none}#bar.svelte-1uvbuzc .logo.logo-behind.svelte-1uvbuzc{pointer-events:none}#bar.svelte-1uvbuzc #bar-right.svelte-1uvbuzc{margin-left:auto;display:flex;margin-right:1rem;margin-top:1rem;position:relative}#bar.svelte-1uvbuzc #bar-right #menus.svelte-1uvbuzc{display:flex}#bar.svelte-1uvbuzc #bar-right #menus #menu.svelte-1uvbuzc{height:10rem;display:flex;flex-direction:column;justify-content:space-between;margin-right:1rem;margin-left:-0.6rem}#bar.svelte-1uvbuzc #bar-right #menus #menu.svelte-1uvbuzc .menu-item{font-weight:750;font-style:italic;flex:1;width:auto;display:flex;align-items:center;padding:0 0.6rem}#bar.svelte-1uvbuzc.svelte-1uvbuzc{width:100%}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiTmF2QmFyLnN2ZWx0ZSIsIm1hcHBpbmdzIjoiQUE0Q2lCLG1DQUNqQixLQUFLLENBQUksSUFBQyxDQUNWLFVBQVUsQ0FBSSxJQUFHLENBQ2pCLGFBQVMsTUFDVCxPQUFRLENBQUcsSUFBQyxDQUNaLFNBQVUsS0FDVixDQUNBLG1CQUFJLENBQUMsd0JBQVUsQ0FDZixPQUFTLENBQUMsSUFBSyxDQUNmLGNBQWdCLE9BQ2hCLENBQ0EsbUJBQUksQ0FBQyxTQUFJLGdDQUNQLFVBQU0sUUFDUixDQUNBLG1CQUFFLENBQUcsbUJBQUMsQ0FDTiw2QkFDQSxDQUNBLG1CQUFDLE1BQU8sMkJBQ1AsQ0FDQSxRQUFRLFNBQ1IsQ0FFQSx3Q0FBTyxDQUlQLFNBQUksS0FBeUIsQ0FFN0IsV0FBSSxHQUNKLE1BQUksWUFBeUIsQ0FDN0IsZUFBSSxDQUEyQixJQUUvQixDQUVBLG1CQUFJLDZCQUFlLENBRW5CLE1BQVMsa0JBQWtCLHVCQUV6Qix1QkFBWSxHQUNiLFVBQU8sZ0NBRVAsQ0FDRCxpQ0FHQSxDQUtBLEdBQUksQ0FFQSwwQkFBMEIsUUFBUSxDQUl0QyxNQUNDLENBQ0EsU0FBTyxlQUFpQixRQUFRLEtBRTlCLENBRUYsb0JBQWEsUUFBZ0IsTUFBQyxPQUU3QixVQUdBLFdBQWdCLFFBQVMsbUJBR3pCLGdDQUdDLENBQ0Ysb0JBQWEsWUFBaUIsZ0JBRzVCLFdBQWEsTUFBQyxRQUFhLEdBTTlCLFdBQUUsd0JBRUYsR0FDQyxTQUFPLDBCQUNULENBQ0MsS0FBTSIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJOYXZCYXIuc3ZlbHRlIl19 */");
+	append_styles(target, "svelte-1g31o1", "#bar.svelte-1g31o1.svelte-1g31o1{width:100%;margin-top:1rem;margin-bottom:1rem;display:flex;flex-wrap:wrap}#bar.svelte-1g31o1 #bar-left.svelte-1g31o1{display:flex;flex-direction:column}#bar.svelte-1g31o1 #bar-left #logo-container.svelte-1g31o1{margin-top:1.25rem}#bar.svelte-1g31o1 mark.svelte-1g31o1{background:var(--accent-dark)}#bar.svelte-1g31o1 .logo.logo-behind.svelte-1g31o1{position:absolute}#bar.svelte-1g31o1 .logo.svelte-1g31o1{font-size:4rem;margin-left:0;height:fit-content;text-decoration:none}#bar.svelte-1g31o1 .logo.hovered.svelte-1g31o1{color:var(--accent-dark) !important}@keyframes svelte-1g31o1-distort1{0%{transform:translate(0.5rem, 0.5rem)}12.5%{transform:translate(0.5rem, 0rem)}25%{transform:translate(0.5rem, 1.5rem)}37.5%{transform:translate(0rem, 0.5rem)}50%{transform:translate(0.5rem, 0.5rem)}62.5%{transform:translate(0.5rem, 0rem)}75%{transform:translate(0.5rem, 0.5rem)}87.5%{transform:translate(0rem, 0.5rem)}100%{transform:translate(1.5rem, 0.5rem)}}@keyframes svelte-1g31o1-distort2{0%{transform:translate(0.5rem, 0.5rem)}12.5%{transform:translate(0rem, 0.5rem)}25%{transform:translate(1.5rem, 0.5rem)}37.5%{transform:translate(1.5rem, 0rem)}50%{transform:translate(1.5rem, 0.5rem)}62.5%{transform:translate(0rem, 1.5rem)}75%{transform:translate(0.5rem, 0.5rem)}87.5%{transform:translate(0.5rem, 0rem)}100%{transform:translate(0.5rem, 0.5rem)}}@keyframes svelte-1g31o1-glitch-anim3{0%{clip:rect(1.2rem, 9999px, 2.5rem, 0);transform-origin:center}2%{clip:rect(0.2rem, 9999px, 4.5rem, 0);transform-origin:center}4%{clip:rect(0.3rem, 9999px, 4rem, 0);transform-origin:center}6%{clip:rect(3.4rem, 9999px, 4rem, 0);transform-origin:center}8%{clip:rect(2.2rem, 9999px, 1rem, 0);transform-origin:center}10%{clip:rect(3.8rem, 9999px, 1.5rem, 0);transform-origin:center}12%{clip:rect(2.9rem, 9999px, 2.5rem, 0);transform-origin:center}14%{clip:rect(2.9rem, 9999px, 0.5rem, 0);transform-origin:center}16%{clip:rect(2.8rem, 9999px, 1.5rem, 0);transform-origin:center}18%{clip:rect(3.3rem, 9999px, 0.5rem, 0);transform-origin:center}20%{clip:rect(3.1rem, 9999px, 4rem, 0);transform-origin:center}22%{clip:rect(0.7rem, 9999px, 5rem, 0);transform-origin:center}24%{clip:rect(1rem, 9999px, 1rem, 0);transform-origin:center}26%{clip:rect(0.1rem, 9999px, 2rem, 0);transform-origin:center}28%{clip:rect(2.9rem, 9999px, 2.5rem, 0);transform-origin:center}30%{clip:rect(0.7rem, 9999px, 3rem, 0);transform-origin:center}32%{clip:rect(3.9rem, 9999px, 4rem, 0);transform-origin:center}34%{clip:rect(3.8rem, 9999px, 5rem, 0);transform-origin:center}36%{clip:rect(1.9rem, 9999px, 1.5rem, 0);transform-origin:center}38%{clip:rect(3.3rem, 9999px, 1rem, 0);transform-origin:center}40%{clip:rect(2.8rem, 9999px, 1rem, 0);transform-origin:center}42%{clip:rect(0.1rem, 9999px, 1.5rem, 0);transform-origin:center}44%{clip:rect(0.7rem, 9999px, 2.5rem, 0);transform-origin:center}46%{clip:rect(0.9rem, 9999px, 5rem, 0);transform-origin:center}48%{clip:rect(3.6rem, 9999px, 3rem, 0);transform-origin:center}50%{clip:rect(0.6rem, 9999px, 3.5rem, 0);transform-origin:center}52%{clip:rect(2.8rem, 9999px, 5rem, 0);transform-origin:center}54%{clip:rect(3rem, 9999px, 3.5rem, 0);transform-origin:center}56%{clip:rect(3rem, 9999px, 3rem, 0);transform-origin:center}58%{clip:rect(1.3rem, 9999px, 3.5rem, 0);transform-origin:center}60%{clip:rect(2.2rem, 9999px, 2rem, 0);transform-origin:center}62%{clip:rect(0.9rem, 9999px, 2rem, 0);transform-origin:center}64%{clip:rect(3.1rem, 9999px, 2rem, 0);transform-origin:center}66%{clip:rect(0.9rem, 9999px, 2rem, 0);transform-origin:center}68%{clip:rect(0.7rem, 9999px, 4rem, 0);transform-origin:center}70%{clip:rect(0.2rem, 9999px, 1.5rem, 0);transform-origin:center}72%{clip:rect(2.3rem, 9999px, 3rem, 0);transform-origin:center}74%{clip:rect(3.2rem, 9999px, 1.5rem, 0);transform-origin:center}76%{clip:rect(1.5rem, 9999px, 1.5rem, 0);transform-origin:center}78%{clip:rect(0.2rem, 9999px, 5rem, 0);transform-origin:center}80%{clip:rect(2.7rem, 9999px, 5rem, 0);transform-origin:center}82%{clip:rect(2.1rem, 9999px, 3.5rem, 0);transform-origin:center}84%{clip:rect(2.9rem, 9999px, 4rem, 0);transform-origin:center}86%{clip:rect(2.2rem, 9999px, 5rem, 0);transform-origin:center}88%{clip:rect(1.3rem, 9999px, 4rem, 0);transform-origin:center}90%{clip:rect(0.7rem, 9999px, 2.5rem, 0);transform-origin:center}92%{clip:rect(3.8rem, 9999px, 1rem, 0);transform-origin:center}94%{clip:rect(1.3rem, 9999px, 4.5rem, 0);transform-origin:center}96%{clip:rect(3.4rem, 9999px, 1.5rem, 0);transform-origin:center}98%{clip:rect(1.7rem, 9999px, 4.5rem, 0);transform-origin:center}}@keyframes svelte-1g31o1-cooool{0%{color:pink !important}2%{color:pink !important}4%{color:pink !important}6%{color:pink !important}8%{color:pink !important}10%{color:pink !important}12%{color:pink !important}14%{color:pink !important}16%{color:pink !important}18%{color:pink !important}20%{color:pink !important}22%{color:pink !important}24%{color:pink !important}26%{color:pink !important}28%{color:pink !important}30%{color:pink !important}32%{color:pink !important}34%{color:pink !important}36%{color:pink !important}38%{color:pink !important}40%{color:pink !important}42%{color:pink !important}44%{color:pink !important}46%{color:pink !important}48%{color:pink !important}50%{color:pink !important}52%{color:pink !important}54%{color:pink !important}56%{color:pink !important}58%{color:pink !important}60%{color:pink !important}62%{color:pink !important}64%{color:pink !important}66%{color:pink !important}68%{color:pink !important}70%{color:pink !important}72%{color:pink !important}74%{color:pink !important}76%{color:pink !important}78%{color:pink !important}80%{color:pink !important}82%{color:pink !important}84%{color:pink !important}86%{color:pink !important}88%{color:pink !important}90%{color:pink !important}92%{color:pink !important}94%{color:pink !important}96%{color:pink !important}98%{color:pink !important}}#bar.svelte-1g31o1 .logo.hovered.hover-effect-0.svelte-1g31o1{animation:svelte-1g31o1-glitch-anim3 10s infinite linear alternate-reverse}#bar.svelte-1g31o1 .logo.hovered.hover-effect-0.logo-behind-a.svelte-1g31o1{color:#ff5500 !important;animation:svelte-1g31o1-distort1 300ms linear infinite, svelte-1g31o1-glitch-anim3 5s infinite linear alternate-reverse, svelte-1g31o1-cooool 5s infinite linear alternate-reverse}#bar.svelte-1g31o1 .logo.hovered.hover-effect-0.logo-behind-b.svelte-1g31o1{color:#450f8b !important;animation:svelte-1g31o1-distort2 300ms linear infinite, svelte-1g31o1-glitch-anim3 3s infinite linear alternate-reverse}#bar.svelte-1g31o1 .logo.hover-effect-1.svelte-1g31o1{animation:svelte-1g31o1-glitch-skew 1s infinite linear alternate-reverse}@keyframes svelte-1g31o1-glitch-anim{0%{clip:rect(4rem, 9999px, 3rem, 0);transform:skew(3.4deg);z-index:2}2%{clip:rect(0.8rem, 9999px, 2.5rem, 0);transform:skew(4.6deg);z-index:4}4%{clip:rect(2rem, 9999px, 5rem, 0);transform:skew(0.9deg);z-index:4}6%{clip:rect(1.9rem, 9999px, 1rem, 0);transform:skew(6.9deg);z-index:3}8%{clip:rect(3.1rem, 9999px, 0.5rem, 0);transform:skew(5.1deg);z-index:3}10%{clip:rect(2.4rem, 9999px, 2.5rem, 0);transform:skew(1.9deg);z-index:1}12%{clip:rect(1.6rem, 9999px, 5rem, 0);transform:skew(4.4deg);z-index:1}14%{clip:rect(2.5rem, 9999px, 4rem, 0);transform:skew(9.6deg);z-index:3}16%{clip:rect(1rem, 9999px, 3.5rem, 0);transform:skew(7.5deg);z-index:1}18%{clip:rect(1.6rem, 9999px, 3.5rem, 0);transform:skew(7.9deg);z-index:1}20%{clip:rect(2.2rem, 9999px, 2.5rem, 0);transform:skew(1.1deg);z-index:3}22%{clip:rect(0.5rem, 9999px, 2rem, 0);transform:skew(6.1deg);z-index:4}24%{clip:rect(0.9rem, 9999px, 5rem, 0);transform:skew(5.2deg);z-index:1}26%{clip:rect(3.4rem, 9999px, 4rem, 0);transform:skew(1.6deg);z-index:1}28%{clip:rect(4rem, 9999px, 5rem, 0);transform:skew(4.7deg);z-index:4}30%{clip:rect(1.9rem, 9999px, 0.5rem, 0);transform:skew(6.9deg);z-index:1}32%{clip:rect(0.8rem, 9999px, 1.5rem, 0);transform:skew(9.8deg);z-index:1}34%{clip:rect(2.5rem, 9999px, 5rem, 0);transform:skew(3deg);z-index:3}36%{clip:rect(2.3rem, 9999px, 3.5rem, 0);transform:skew(8.3deg);z-index:4}38%{clip:rect(3.1rem, 9999px, 5rem, 0);transform:skew(2.1deg);z-index:4}40%{clip:rect(2.3rem, 9999px, 2rem, 0);transform:skew(3.6deg);z-index:4}42%{clip:rect(2.5rem, 9999px, 4rem, 0);transform:skew(3.5deg);z-index:2}44%{clip:rect(4rem, 9999px, 0.5rem, 0);transform:skew(3.5deg);z-index:3}46%{clip:rect(1.3rem, 9999px, 3rem, 0);transform:skew(9.8deg);z-index:2}48%{clip:rect(0.7rem, 9999px, 0.5rem, 0);transform:skew(4.5deg);z-index:4}50%{clip:rect(2.3rem, 9999px, 0.5rem, 0);transform:skew(0.3deg);z-index:2}52%{clip:rect(1rem, 9999px, 1rem, 0);transform:skew(4.2deg);z-index:1}54%{clip:rect(2.9rem, 9999px, 4.5rem, 0);transform:skew(6deg);z-index:2}56%{clip:rect(1.1rem, 9999px, 2.5rem, 0);transform:skew(1.7deg);z-index:1}58%{clip:rect(2.3rem, 9999px, 1rem, 0);transform:skew(1.8deg);z-index:3}60%{clip:rect(3.4rem, 9999px, 5rem, 0);transform:skew(3.3deg);z-index:4}62%{clip:rect(3.6rem, 9999px, 4rem, 0);transform:skew(6.8deg);z-index:1}64%{clip:rect(2.4rem, 9999px, 4rem, 0);transform:skew(5.1deg);z-index:2}66%{clip:rect(2.4rem, 9999px, 3rem, 0);transform:skew(2.3deg);z-index:3}68%{clip:rect(1.2rem, 9999px, 4.5rem, 0);transform:skew(1.2deg);z-index:1}70%{clip:rect(0.3rem, 9999px, 3rem, 0);transform:skew(9.4deg);z-index:2}72%{clip:rect(3.8rem, 9999px, 4rem, 0);transform:skew(2.4deg);z-index:3}74%{clip:rect(0.4rem, 9999px, 3rem, 0);transform:skew(5.8deg);z-index:1}76%{clip:rect(3.8rem, 9999px, 1rem, 0);transform:skew(7.2deg);z-index:3}78%{clip:rect(1.8rem, 9999px, 3.5rem, 0);transform:skew(3.2deg);z-index:4}80%{clip:rect(1.5rem, 9999px, 5rem, 0);transform:skew(3.4deg);z-index:4}82%{clip:rect(0.2rem, 9999px, 4rem, 0);transform:skew(4deg);z-index:1}84%{clip:rect(0.2rem, 9999px, 2.5rem, 0);transform:skew(7.6deg);z-index:2}86%{clip:rect(3.2rem, 9999px, 0.5rem, 0);transform:skew(1.9deg);z-index:1}88%{clip:rect(3.8rem, 9999px, 3.5rem, 0);transform:skew(5.8deg);z-index:4}90%{clip:rect(3.8rem, 9999px, 2rem, 0);transform:skew(9.6deg);z-index:3}92%{clip:rect(3.6rem, 9999px, 1.5rem, 0);transform:skew(7.5deg);z-index:1}94%{clip:rect(2.9rem, 9999px, 3rem, 0);transform:skew(9.2deg);z-index:2}96%{clip:rect(2rem, 9999px, 2.5rem, 0);transform:skew(6.3deg);z-index:3}98%{clip:rect(0.3rem, 9999px, 0.5rem, 0);transform:skew(5.9deg);z-index:4}}@keyframes svelte-1g31o1-glitch-anim2{0%{clip:rect(0.16rem, 99999px, 3.5rem, 0)}0.6666666667%{clip:rect(0.2rem, 99999px, 5.5rem, 0)}1.3333333333%{clip:rect(0.02rem, 99999px, 6.4rem, 0)}2%{clip:rect(0.04rem, 99999px, 0.3rem, 0)}2.6666666667%{clip:rect(0.14rem, 99999px, 2.4rem, 0)}3.3333333333%{clip:rect(0.12rem, 99999px, 9.3rem, 0)}4%{clip:rect(0.04rem, 99999px, 0.1rem, 0)}4.6666666667%{clip:rect(0.16rem, 99999px, 9.2rem, 0)}5.3333333333%{clip:rect(0.04rem, 99999px, 7.1rem, 0)}6%{clip:rect(0.1rem, 99999px, 0.2rem, 0)}6.6666666667%{clip:rect(0.04rem, 99999px, 2.1rem, 0)}7.3333333333%{clip:rect(0.16rem, 99999px, 9.9rem, 0)}8%{clip:rect(0.08rem, 99999px, 8.7rem, 0)}8.6666666667%{clip:rect(0.2rem, 99999px, 7.9rem, 0)}9.3333333333%{clip:rect(0.02rem, 99999px, 1.7rem, 0)}10%{clip:rect(0.14rem, 99999px, 6.5rem, 0)}10.6666666667%{clip:rect(0.14rem, 99999px, 8.5rem, 0)}11.3333333333%{clip:rect(0.18rem, 99999px, 4.4rem, 0)}12%{clip:rect(0.08rem, 99999px, 1rem, 0)}12.6666666667%{clip:rect(0.18rem, 99999px, 2.3rem, 0)}13.3333333333%{clip:rect(0.08rem, 99999px, 4.4rem, 0)}14%{clip:rect(0.08rem, 99999px, 6.4rem, 0)}14.6666666667%{clip:rect(0.08rem, 99999px, 2rem, 0)}15.3333333333%{clip:rect(0.04rem, 99999px, 0.4rem, 0)}16%{clip:rect(0.14rem, 99999px, 2.7rem, 0)}16.6666666667%{clip:rect(0.16rem, 99999px, 9.6rem, 0)}17.3333333333%{clip:rect(0.08rem, 99999px, 8.8rem, 0)}18%{clip:rect(0.06rem, 99999px, 7.7rem, 0)}18.6666666667%{clip:rect(0.02rem, 99999px, 9.5rem, 0)}19.3333333333%{clip:rect(0.18rem, 99999px, 2.4rem, 0)}20%{clip:rect(0.02rem, 99999px, 1.4rem, 0)}20.6666666667%{clip:rect(0.2rem, 99999px, 4.6rem, 0)}21.3333333333%{clip:rect(0.08rem, 99999px, 6.9rem, 0)}22%{clip:rect(0.18rem, 99999px, 3.8rem, 0)}22.6666666667%{clip:rect(0.12rem, 99999px, 7rem, 0)}23.3333333333%{clip:rect(0.16rem, 99999px, 1.2rem, 0)}24%{clip:rect(0.16rem, 99999px, 5.3rem, 0)}24.6666666667%{clip:rect(0.06rem, 99999px, 5rem, 0)}25.3333333333%{clip:rect(0.18rem, 99999px, 10rem, 0)}26%{clip:rect(0.12rem, 99999px, 6.8rem, 0)}26.6666666667%{clip:rect(0.16rem, 99999px, 4.5rem, 0)}27.3333333333%{clip:rect(0.18rem, 99999px, 6.1rem, 0)}28%{clip:rect(0.04rem, 99999px, 3.3rem, 0)}28.6666666667%{clip:rect(0.12rem, 99999px, 1rem, 0)}29.3333333333%{clip:rect(0.04rem, 99999px, 7.9rem, 0)}30%{clip:rect(0.06rem, 99999px, 0.1rem, 0)}30.6666666667%{clip:rect(0.2rem, 99999px, 0.2rem, 0)}31.3333333333%{clip:rect(0.02rem, 99999px, 2.6rem, 0)}32%{clip:rect(0.06rem, 99999px, 1.6rem, 0)}32.6666666667%{clip:rect(0.16rem, 99999px, 3.7rem, 0)}33.3333333333%{clip:rect(0.12rem, 99999px, 0.5rem, 0)}34%{clip:rect(0.06rem, 99999px, 1.2rem, 0)}34.6666666667%{clip:rect(0.04rem, 99999px, 4.1rem, 0)}35.3333333333%{clip:rect(0.04rem, 99999px, 8.1rem, 0)}36%{clip:rect(0.1rem, 99999px, 1.7rem, 0)}36.6666666667%{clip:rect(0.16rem, 99999px, 3.3rem, 0)}37.3333333333%{clip:rect(0.08rem, 99999px, 0.8rem, 0)}38%{clip:rect(0.16rem, 99999px, 7.3rem, 0)}38.6666666667%{clip:rect(0.12rem, 99999px, 1.9rem, 0)}39.3333333333%{clip:rect(0.04rem, 99999px, 6.2rem, 0)}40%{clip:rect(0.14rem, 99999px, 9.7rem, 0)}40.6666666667%{clip:rect(0.16rem, 99999px, 1.7rem, 0)}41.3333333333%{clip:rect(0.18rem, 99999px, 2.9rem, 0)}42%{clip:rect(0.08rem, 99999px, 4.7rem, 0)}42.6666666667%{clip:rect(0.1rem, 99999px, 1.8rem, 0)}43.3333333333%{clip:rect(0.2rem, 99999px, 4.7rem, 0)}44%{clip:rect(0.02rem, 99999px, 3.3rem, 0)}44.6666666667%{clip:rect(0.14rem, 99999px, 9.6rem, 0)}45.3333333333%{clip:rect(0.14rem, 99999px, 4.7rem, 0)}46%{clip:rect(0.06rem, 99999px, 8.4rem, 0)}46.6666666667%{clip:rect(0.1rem, 99999px, 6rem, 0)}47.3333333333%{clip:rect(0.02rem, 99999px, 9.6rem, 0)}48%{clip:rect(0.1rem, 99999px, 7.2rem, 0)}48.6666666667%{clip:rect(0.14rem, 99999px, 5.7rem, 0)}49.3333333333%{clip:rect(0.18rem, 99999px, 8.5rem, 0)}50%{clip:rect(0.2rem, 99999px, 9.6rem, 0)}50.6666666667%{clip:rect(0.12rem, 99999px, 6.9rem, 0)}51.3333333333%{clip:rect(0.04rem, 99999px, 8.8rem, 0)}52%{clip:rect(0.1rem, 99999px, 7.1rem, 0)}52.6666666667%{clip:rect(0.04rem, 99999px, 6.5rem, 0)}53.3333333333%{clip:rect(0.14rem, 99999px, 9.8rem, 0)}54%{clip:rect(0.18rem, 99999px, 7.3rem, 0)}54.6666666667%{clip:rect(0.06rem, 99999px, 3rem, 0)}55.3333333333%{clip:rect(0.06rem, 99999px, 0.3rem, 0)}56%{clip:rect(0.2rem, 99999px, 2.1rem, 0)}56.6666666667%{clip:rect(0.02rem, 99999px, 3.7rem, 0)}57.3333333333%{clip:rect(0.14rem, 99999px, 4.3rem, 0)}58%{clip:rect(0.14rem, 99999px, 3.6rem, 0)}58.6666666667%{clip:rect(0.2rem, 99999px, 9rem, 0)}59.3333333333%{clip:rect(0.12rem, 99999px, 4rem, 0)}60%{clip:rect(0.1rem, 99999px, 3.5rem, 0)}60.6666666667%{clip:rect(0.06rem, 99999px, 7.8rem, 0)}61.3333333333%{clip:rect(0.14rem, 99999px, 8.7rem, 0)}62%{clip:rect(0.18rem, 99999px, 3.7rem, 0)}62.6666666667%{clip:rect(0.02rem, 99999px, 9rem, 0)}63.3333333333%{clip:rect(0.06rem, 99999px, 7.9rem, 0)}64%{clip:rect(0.18rem, 99999px, 6.5rem, 0)}64.6666666667%{clip:rect(0.18rem, 99999px, 7.2rem, 0)}65.3333333333%{clip:rect(0.02rem, 99999px, 5.1rem, 0)}66%{clip:rect(0.2rem, 99999px, 0.3rem, 0)}66.6666666667%{clip:rect(0.18rem, 99999px, 10rem, 0)}67.3333333333%{clip:rect(0.04rem, 99999px, 6.2rem, 0)}68%{clip:rect(0.2rem, 99999px, 8.8rem, 0)}68.6666666667%{clip:rect(0.04rem, 99999px, 8.2rem, 0)}69.3333333333%{clip:rect(0.02rem, 99999px, 9.1rem, 0)}70%{clip:rect(0.18rem, 99999px, 1rem, 0)}70.6666666667%{clip:rect(0.04rem, 99999px, 1.4rem, 0)}71.3333333333%{clip:rect(0.16rem, 99999px, 6.1rem, 0)}72%{clip:rect(0.02rem, 99999px, 1.3rem, 0)}72.6666666667%{clip:rect(0.14rem, 99999px, 9.9rem, 0)}73.3333333333%{clip:rect(0.18rem, 99999px, 4.7rem, 0)}74%{clip:rect(0.18rem, 99999px, 8.8rem, 0)}74.6666666667%{clip:rect(0.02rem, 99999px, 8rem, 0)}75.3333333333%{clip:rect(0.08rem, 99999px, 6rem, 0)}76%{clip:rect(0.18rem, 99999px, 8.6rem, 0)}76.6666666667%{clip:rect(0.18rem, 99999px, 3.1rem, 0)}77.3333333333%{clip:rect(0.16rem, 99999px, 9rem, 0)}78%{clip:rect(0.2rem, 99999px, 5rem, 0)}78.6666666667%{clip:rect(0.06rem, 99999px, 4.4rem, 0)}79.3333333333%{clip:rect(0.2rem, 99999px, 1.6rem, 0)}80%{clip:rect(0.04rem, 99999px, 5rem, 0)}80.6666666667%{clip:rect(0.04rem, 99999px, 5.2rem, 0)}81.3333333333%{clip:rect(0.16rem, 99999px, 8.4rem, 0)}82%{clip:rect(0.04rem, 99999px, 0.6rem, 0)}82.6666666667%{clip:rect(0.2rem, 99999px, 7.6rem, 0)}83.3333333333%{clip:rect(0.08rem, 99999px, 2.9rem, 0)}84%{clip:rect(0.06rem, 99999px, 3.7rem, 0)}84.6666666667%{clip:rect(0.2rem, 99999px, 0.3rem, 0)}85.3333333333%{clip:rect(0.2rem, 99999px, 6.4rem, 0)}86%{clip:rect(0.06rem, 99999px, 2.7rem, 0)}86.6666666667%{clip:rect(0.06rem, 99999px, 2.9rem, 0)}87.3333333333%{clip:rect(0.14rem, 99999px, 9.7rem, 0)}88%{clip:rect(0.08rem, 99999px, 7.8rem, 0)}88.6666666667%{clip:rect(0.2rem, 99999px, 1.1rem, 0)}89.3333333333%{clip:rect(0.08rem, 99999px, 1.5rem, 0)}90%{clip:rect(0.2rem, 99999px, 2.4rem, 0)}90.6666666667%{clip:rect(0.16rem, 99999px, 9.3rem, 0)}91.3333333333%{clip:rect(0.06rem, 99999px, 7.8rem, 0)}92%{clip:rect(0.18rem, 99999px, 1.3rem, 0)}92.6666666667%{clip:rect(0.2rem, 99999px, 7.3rem, 0)}93.3333333333%{clip:rect(0.04rem, 99999px, 0.4rem, 0)}94%{clip:rect(0.2rem, 99999px, 5.1rem, 0)}94.6666666667%{clip:rect(0.06rem, 99999px, 1.2rem, 0)}95.3333333333%{clip:rect(0.18rem, 99999px, 6.7rem, 0)}96%{clip:rect(0.2rem, 99999px, 2.2rem, 0)}96.6666666667%{clip:rect(0.04rem, 99999px, 0.5rem, 0)}97.3333333333%{clip:rect(0.16rem, 99999px, 4.7rem, 0)}98%{clip:rect(0.14rem, 99999px, 1.2rem, 0)}98.6666666667%{clip:rect(0.02rem, 99999px, 6rem, 0)}99.3333333333%{clip:rect(0.02rem, 99999px, 7.2rem, 0)}}@keyframes svelte-1g31o1-glitch-skew{0%{transform:skew(1deg)}10%{transform:skew(1deg)}20%{transform:skew(2deg)}30%{transform:skew(-2deg)}40%{transform:skew(1deg)}50%{transform:skew(-1deg)}60%{transform:skew(-3deg)}70%{transform:skew(-2deg)}80%{transform:skew(-1deg)}90%{transform:skew(-2deg)}}#bar.svelte-1g31o1 .logo.hover-effect-1.logo-behind-a.svelte-1g31o1{color:var(--accent-light);transform:translateX(-0.5rem);color:#ff5500 !important;text-shadow:-2px 0 #ff5500, 2px 2px #ff5500;clip:rect(44px, 450px, 56px, 0);animation:svelte-1g31o1-glitch-anim2 5s infinite linear alternate-reverse}#bar.svelte-1g31o1 .logo.hover-effect-1.logo-behind-b.svelte-1g31o1{color:#bfcc2e !important;z-index:1;transform:translateX(0.2rem);text-shadow:-2px 0 #450f8b;clip:rect(44px, 450px, 56px, 0);animation:svelte-1g31o1-glitch-anim 5s infinite linear alternate-reverse}#bar.svelte-1g31o1 .logo.logo-behind.svelte-1g31o1{width:0px;height:0px;overflow:visible}#bar.svelte-1g31o1 .logo.logo-behind.svelte-1g31o1:not(.hovered){display:none}#bar.svelte-1g31o1 .logo.logo-behind.svelte-1g31o1{pointer-events:none}#bar.svelte-1g31o1 #bar-right.svelte-1g31o1{margin-left:auto;display:flex;margin-right:1rem;margin-top:1rem;position:relative}#bar.svelte-1g31o1 #bar-right #menus.svelte-1g31o1{display:flex}#bar.svelte-1g31o1 #bar-right #menus #menu.svelte-1g31o1{height:10rem;display:flex;flex-direction:column;justify-content:space-between;margin-right:1rem;margin-left:-0.6rem}#bar.svelte-1g31o1 #bar-right #menus #menu.svelte-1g31o1 .menu-item{font-weight:750;font-style:italic;flex:1;width:auto;display:flex;align-items:center;padding:0 0.6rem}#bar.svelte-1g31o1.svelte-1g31o1{width:100%}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiTmF2QmFyLnN2ZWx0ZSIsIm1hcHBpbmdzIjoiQUE0Q2lCLGlDQUNqQixLQUFLLENBQUksSUFBQyxDQUNWLFVBQVUsQ0FBSSxJQUFHLENBQ2pCLGFBQVMsTUFDVCxPQUFRLENBQUcsSUFBQyxDQUNaLFNBQVUsS0FDVixDQUNBLGtCQUFJLENBQUMsdUJBQVUsQ0FDZixPQUFTLENBQUMsSUFBSyxDQUNmLGNBQWdCLE9BQ2hCLENBQ0Esa0JBQUksQ0FBQyxTQUFJLCtCQUNQLFVBQU0sUUFDUixDQUNBLGtCQUFFLENBQUcsa0JBQUMsQ0FDTiw2QkFDQSxDQUNBLGtCQUFDLE1BQU8sMEJBQ1AsQ0FDQSxRQUFRLFNBQ1IsQ0FFQSxzQ0FBTyxDQUlQLFNBQUksS0FBeUIsQ0FFN0IsV0FBSSxHQUNKLE1BQUksWUFBeUIsQ0FDN0IsZUFBSSxDQUEyQixJQUUvQixDQUVBLGtCQUFJLDRCQUFlLENBRW5CLE1BQVMsa0JBQWtCLHVCQUV6QixzQkFBWSxHQUNiLFVBQU8sZ0NBRVAsQ0FDRCxpQ0FHQSxDQUtBLEdBQUksQ0FFQSwwQkFBMEIsUUFBUSxDQUl0QyxNQUNDLENBQ0EsU0FBTyxlQUFpQixRQUFRLEtBRTlCLENBRUYsb0JBQWEsUUFBZ0IsTUFBQyxPQUU3QixVQUdBLFdBQWdCLFFBQVMsbUJBR3pCLGdDQUdDLENBQ0Ysb0JBQWEsWUFBaUIsZ0JBRzVCLFdBQWEsTUFBQyxRQUFhLEdBTTlCLFdBQUUsdUJBRUYsR0FDQyxTQUFPLDBCQUNULENBQ0MsS0FBTSIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJOYXZCYXIuc3ZlbHRlIl19 */");
 }
 
 // (1314:1) {:else}
@@ -10685,7 +10685,7 @@ function NavBar_svelte_create_else_block(ctx) {
 		c: function create() {
 			style = dom_element("style");
 			style.innerHTML = ``;
-			add_location(style, NavBar_svelte_file, -1, 26532);
+			add_location(style, NavBar_svelte_file, -1, 26486);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, style, anchor);
@@ -10716,7 +10716,7 @@ function create_if_block_2(ctx) {
 		c: function create() {
 			style = dom_element("style");
 			style.textContent = "#bar-right{\n\twidth: 100%;\n}\n#toggle-container{\n\tmargin-left: 0px;\n\tmargin-right: auto;\n}";
-			add_location(style, NavBar_svelte_file, -1, 26415);
+			add_location(style, NavBar_svelte_file, -1, 26369);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, style, anchor);
@@ -10918,38 +10918,38 @@ function NavBar_svelte_create_fragment(ctx) {
 			create_component(link2.$$.fragment);
 			t12 = space();
 			create_component(link3.$$.fragment);
-			attr_dev(mark, "class", "svelte-1uvbuzc");
-			add_location(mark, NavBar_svelte_file, -1, 26765);
+			attr_dev(mark, "class", "svelte-1g31o1");
+			add_location(mark, NavBar_svelte_file, -1, 26719);
 			attr_dev(a0, "href", "/");
-			attr_dev(a0, "class", a0_class_value = "logo logo-behind logo-behind-a " + /*hovered_class*/ ctx[6] + " svelte-1uvbuzc");
-			add_location(a0, NavBar_svelte_file, -1, 26693);
+			attr_dev(a0, "class", a0_class_value = "logo logo-behind logo-behind-a " + /*hovered_class*/ ctx[6] + " svelte-1g31o1");
+			add_location(a0, NavBar_svelte_file, -1, 26647);
 			attr_dev(a1, "href", "/");
-			attr_dev(a1, "class", a1_class_value = "logo logo-behind logo-behind-b " + /*hovered_class*/ ctx[6] + " svelte-1uvbuzc");
-			add_location(a1, NavBar_svelte_file, -1, 26808);
+			attr_dev(a1, "class", a1_class_value = "logo logo-behind logo-behind-b " + /*hovered_class*/ ctx[6] + " svelte-1g31o1");
+			add_location(a1, NavBar_svelte_file, -1, 26762);
 			attr_dev(a2, "href", "/");
-			attr_dev(a2, "class", a2_class_value = "logo " + /*hovered_class*/ ctx[6] + " svelte-1uvbuzc");
-			add_location(a2, NavBar_svelte_file, -1, 26900);
+			attr_dev(a2, "class", a2_class_value = "logo " + /*hovered_class*/ ctx[6] + " svelte-1g31o1");
+			add_location(a2, NavBar_svelte_file, -1, 26854);
 			attr_dev(div0, "id", "logo-container");
-			attr_dev(div0, "class", "svelte-1uvbuzc");
-			add_location(div0, NavBar_svelte_file, -1, 26664);
+			attr_dev(div0, "class", "svelte-1g31o1");
+			add_location(div0, NavBar_svelte_file, -1, 26618);
 			attr_dev(div1, "id", "bar-left");
-			attr_dev(div1, "class", "svelte-1uvbuzc");
-			add_location(div1, NavBar_svelte_file, -1, 26617);
+			attr_dev(div1, "class", "svelte-1g31o1");
+			add_location(div1, NavBar_svelte_file, -1, 26571);
 			attr_dev(div2, "id", "menu");
-			attr_dev(div2, "class", "svelte-1uvbuzc");
-			add_location(div2, NavBar_svelte_file, -1, 27202);
+			attr_dev(div2, "class", "svelte-1g31o1");
+			add_location(div2, NavBar_svelte_file, -1, 27156);
 			attr_dev(div3, "id", "menu");
-			attr_dev(div3, "class", "svelte-1uvbuzc");
-			add_location(div3, NavBar_svelte_file, -1, 27503);
+			attr_dev(div3, "class", "svelte-1g31o1");
+			add_location(div3, NavBar_svelte_file, -1, 27457);
 			attr_dev(div4, "id", "menus");
-			attr_dev(div4, "class", "svelte-1uvbuzc");
-			add_location(div4, NavBar_svelte_file, -1, 27156);
+			attr_dev(div4, "class", "svelte-1g31o1");
+			add_location(div4, NavBar_svelte_file, -1, 27110);
 			attr_dev(div5, "id", "bar-right");
-			attr_dev(div5, "class", "svelte-1uvbuzc");
-			add_location(div5, NavBar_svelte_file, -1, 27057);
+			attr_dev(div5, "class", "svelte-1g31o1");
+			add_location(div5, NavBar_svelte_file, -1, 27011);
 			attr_dev(nav, "id", "bar");
-			attr_dev(nav, "class", "svelte-1uvbuzc");
-			add_location(nav, NavBar_svelte_file, -1, 26574);
+			attr_dev(nav, "class", "svelte-1g31o1");
+			add_location(nav, NavBar_svelte_file, -1, 26528);
 		},
 		l: function claim(nodes) {
 			throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
@@ -11009,15 +11009,15 @@ function NavBar_svelte_create_fragment(ctx) {
 				}
 			}
 
-			if (!current || dirty & /*hovered_class*/ 64 && a0_class_value !== (a0_class_value = "logo logo-behind logo-behind-a " + /*hovered_class*/ ctx[6] + " svelte-1uvbuzc")) {
+			if (!current || dirty & /*hovered_class*/ 64 && a0_class_value !== (a0_class_value = "logo logo-behind logo-behind-a " + /*hovered_class*/ ctx[6] + " svelte-1g31o1")) {
 				attr_dev(a0, "class", a0_class_value);
 			}
 
-			if (!current || dirty & /*hovered_class*/ 64 && a1_class_value !== (a1_class_value = "logo logo-behind logo-behind-b " + /*hovered_class*/ ctx[6] + " svelte-1uvbuzc")) {
+			if (!current || dirty & /*hovered_class*/ 64 && a1_class_value !== (a1_class_value = "logo logo-behind logo-behind-b " + /*hovered_class*/ ctx[6] + " svelte-1g31o1")) {
 				attr_dev(a1, "class", a1_class_value);
 			}
 
-			if (!current || dirty & /*hovered_class*/ 64 && a2_class_value !== (a2_class_value = "logo " + /*hovered_class*/ ctx[6] + " svelte-1uvbuzc")) {
+			if (!current || dirty & /*hovered_class*/ 64 && a2_class_value !== (a2_class_value = "logo " + /*hovered_class*/ ctx[6] + " svelte-1g31o1")) {
 				attr_dev(a2, "class", a2_class_value);
 			}
 
@@ -12353,7 +12353,7 @@ class FavExegfx extends SvelteComponentDev {
 const favprodsPage_svelte_file = "src\\components\\favprodsPage.svelte";
 
 function favprodsPage_svelte_add_css(target) {
-	append_styles(target, "svelte-1n4fud3", "main.svelte-1n4fud3.svelte-1n4fud3{width:100%;min-height:100%;height:fit-content;display:flex;flex-direction:column;max-width:var(--main-max-width)}section.svelte-1n4fud3.svelte-1n4fud3{display:flex;flex-direction:column}section.collapsed.svelte-1n4fud3.svelte-1n4fud3{display:none}.title-container.svelte-1n4fud3.svelte-1n4fud3{padding:0.75rem 0.5rem 0.75rem 0.75rem;margin:1.25rem 0 1.25rem 0.25rem;width:auto;cursor:pointer;display:flex;align-items:center}.title-container.svelte-1n4fud3 svg.svelte-1n4fud3{transition:transform 0.1s ease}.title-container.svelte-1n4fud3.svelte-1n4fud3{}@media(hover: hover){.title-container.svelte-1n4fud3.svelte-1n4fud3:hover{background:var(--accent-dark)}.title-container.svelte-1n4fud3:hover .title.svelte-1n4fud3{color:var(--accent-light) !important}.title-container.svelte-1n4fud3:hover svg.svelte-1n4fud3{fill:var(--accent-light) !important}}.title-container.svelte-1n4fud3.svelte-1n4fud3:active{filter:invert(1);background:var(--accent-light)}.title-container.svelte-1n4fud3 .title.svelte-1n4fud3{font-weight:bolder;font-size:2rem}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZmF2cHJvZHNQYWdlLnN2ZWx0ZSIsIm1hcHBpbmdzIjoiQUFlRyxtQ0FDSCxLQUFLLENBQUksSUFBSSxDQUNiLFVBQVEsTUFDTixNQUFLLGFBQ0wsT0FBQyxDQUFRLEtBQ1gsY0FBZ0IsQ0FBRSxNQUFHLENBQ3JCLFNBQUssQ0FBUSxJQUFFLGlCQUNmLENBRUEscUNBQU8sQ0FDTCxPQUFFLENBQU8sS0FDVCxjQUFLLE9BQ1AsQ0FDQSxPQUFNLHFEQUVOLENBSUMsOENBQWEsQ0FFYixPQUFPLFFBQVMsT0FBTSxpQkFFdEIsTUFBTSxRQUFXLENBQUMsU0FBUyxRQUFRLENBRW5DLEtBQUksS0FBUyxDQUViLE1BQVEsUUFBSyxRQUVaLENBQU0sSUFBSyxZQUNMLENBQUksc0NBRVQsbUJBQVcsV0FDWixvQkFDRCxDQUNELDhDQUFRIiwibmFtZXMiOltdLCJzb3VyY2VzIjpbImZhdnByb2RzUGFnZS5zdmVsdGUiXX0= */");
+	append_styles(target, "svelte-ktuyr7", "main.svelte-ktuyr7.svelte-ktuyr7{width:100%;min-height:100%;height:fit-content;display:flex;flex-direction:column;max-width:var(--main-max-width)}section.svelte-ktuyr7.svelte-ktuyr7{display:flex;flex-direction:column}section.collapsed.svelte-ktuyr7.svelte-ktuyr7{display:none}.title-container.svelte-ktuyr7.svelte-ktuyr7{user-select:none;-webkit-user-select:none;padding:0.75rem 0.5rem 0.75rem 0.75rem;margin:1.25rem 0 1.25rem 0.25rem;width:auto;cursor:pointer;display:flex;align-items:center}.title-container.svelte-ktuyr7 svg.svelte-ktuyr7{transition:transform 0.1s ease}.title-container.svelte-ktuyr7.svelte-ktuyr7{}@media(hover: hover){.title-container.svelte-ktuyr7.svelte-ktuyr7:hover{background:var(--accent-dark)}.title-container.svelte-ktuyr7:hover .title.svelte-ktuyr7{color:var(--accent-light) !important}.title-container.svelte-ktuyr7:hover svg.svelte-ktuyr7{fill:var(--accent-light) !important}}.title-container.svelte-ktuyr7.svelte-ktuyr7:active{filter:invert(1);background:var(--accent-light)}.title-container.svelte-ktuyr7 .title.svelte-ktuyr7{font-weight:bolder;font-size:2rem}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiZmF2cHJvZHNQYWdlLnN2ZWx0ZSIsIm1hcHBpbmdzIjoiQUFlRyxpQ0FDSCxLQUFLLENBQUksSUFBSSxDQUNiLFVBQVEsTUFDTixNQUFLLGFBQ0wsT0FBQyxDQUFRLEtBQ1gsY0FBZ0IsQ0FBRSxNQUFHLENBQ3JCLFNBQUssQ0FBUSxJQUFFLGlCQUNmLENBRUEsbUNBQU8sQ0FDTCxPQUFFLENBQU8sS0FDVCxjQUFLLE9BQ1AsQ0FDQSxPQUFNLG1EQUVOLENBSUMsNENBQWEsQ0FDYixXQUFPLENBQVEsS0FDZixtQkFBZ0IsQ0FBTSxLQUt0QixPQUFJLFFBQTJDLE9BQU8sUUFBTSxRQUFRLENBRXBFLE1BQVEsUUFBSyx3QkFFWixLQUFRLE9BQ0osQ0FBRSxPQUFJLFFBQ1QsaUJBQ0EsUUFFRiw4QkFBQyxtQkFDQSxVQUFNLHFCQUVSLDRDQUFpQiIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJmYXZwcm9kc1BhZ2Uuc3ZlbHRlIl19 */");
 }
 
 function favprodsPage_svelte_get_each_context(ctx, list, i) {
@@ -12362,7 +12362,7 @@ function favprodsPage_svelte_get_each_context(ctx, list, i) {
 	return child_ctx;
 }
 
-// (90:3) {:else}
+// (92:3) {:else}
 function favprodsPage_svelte_create_else_block(ctx) {
 	let favexegfx;
 	let current;
@@ -12394,14 +12394,14 @@ function favprodsPage_svelte_create_else_block(ctx) {
 		block,
 		id: favprodsPage_svelte_create_else_block.name,
 		type: "else",
-		source: "(90:3) {:else}",
+		source: "(92:3) {:else}",
 		ctx
 	});
 
 	return block;
 }
 
-// (88:3) {#if section === 'demos'}
+// (90:3) {#if section === 'demos'}
 function favprodsPage_svelte_create_if_block(ctx) {
 	let favdemos;
 	let current;
@@ -12433,14 +12433,14 @@ function favprodsPage_svelte_create_if_block(ctx) {
 		block,
 		id: favprodsPage_svelte_create_if_block.name,
 		type: "if",
-		source: "(88:3) {#if section === 'demos'}",
+		source: "(90:3) {#if section === 'demos'}",
 		ctx
 	});
 
 	return block;
 }
 
-// (73:1) {#each SECTIONS as section}
+// (75:1) {#each SECTIONS as section}
 function favprodsPage_svelte_create_each_block(ctx) {
 	let div1;
 	let div0;
@@ -12485,11 +12485,11 @@ function favprodsPage_svelte_create_each_block(ctx) {
 			t2 = space();
 			section_1 = dom_element("section");
 			if_block.c();
-			attr_dev(div0, "class", "title svelte-1n4fud3");
+			attr_dev(div0, "class", "title svelte-ktuyr7");
 			attr_dev(div0, "id", div0_id_value = /*section*/ ctx[3]);
-			add_location(div0, favprodsPage_svelte_file, -1, 2270);
+			add_location(div0, favprodsPage_svelte_file, -1, 2380);
 			attr_dev(path, "d", "M480-360 280-559h400L480-360Z");
-			add_location(path, favprodsPage_svelte_file, -1, 2494);
+			add_location(path, favprodsPage_svelte_file, -1, 2604);
 			attr_dev(svg, "xmlns", "http://www.w3.org/2000/svg");
 			attr_dev(svg, "height", "48");
 			attr_dev(svg, "viewBox", "0 -960 960 960");
@@ -12499,13 +12499,13 @@ function favprodsPage_svelte_create_each_block(ctx) {
 			? ""
 			: "transform: scaleY(-1);");
 
-			attr_dev(svg, "class", "svelte-1n4fud3");
-			add_location(svg, favprodsPage_svelte_file, -1, 2330);
-			attr_dev(div1, "class", "title-container svelte-1n4fud3");
-			add_location(div1, favprodsPage_svelte_file, -1, 2177);
-			attr_dev(section_1, "class", "svelte-1n4fud3");
+			attr_dev(svg, "class", "svelte-ktuyr7");
+			add_location(svg, favprodsPage_svelte_file, -1, 2440);
+			attr_dev(div1, "class", "title-container svelte-ktuyr7");
+			add_location(div1, favprodsPage_svelte_file, -1, 2287);
+			attr_dev(section_1, "class", "svelte-ktuyr7");
 			toggle_class(section_1, "collapsed", /*collapsed*/ ctx[0][/*section*/ ctx[3]]);
-			add_location(section_1, favprodsPage_svelte_file, -1, 2558);
+			add_location(section_1, favprodsPage_svelte_file, -1, 2668);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, div1, anchor);
@@ -12563,7 +12563,7 @@ function favprodsPage_svelte_create_each_block(ctx) {
 		block,
 		id: favprodsPage_svelte_create_each_block.name,
 		type: "each",
-		source: "(73:1) {#each SECTIONS as section}",
+		source: "(75:1) {#each SECTIONS as section}",
 		ctx
 	});
 
@@ -12603,8 +12603,8 @@ function favprodsPage_svelte_create_fragment(ctx) {
 
 			t1 = space();
 			create_component(footer.$$.fragment);
-			attr_dev(main, "class", "svelte-1n4fud3");
-			add_location(main, favprodsPage_svelte_file, -1, 1970);
+			attr_dev(main, "class", "svelte-ktuyr7");
+			add_location(main, favprodsPage_svelte_file, -1, 2080);
 		},
 		l: function claim(nodes) {
 			throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
@@ -12700,7 +12700,7 @@ function favprodsPage_svelte_instance($$self, $$props, $$invalidate) {
 	let { $$slots: slots = {}, $$scope } = $$props;
 	validate_slots('FavprodsPage', slots, []);
 	const SECTIONS = ['demos', 'exegfx'];
-	let collapsed = { demos: false, exegfx: false };
+	let collapsed = { demos: true, exegfx: true };
 
 	onMount(() => {
 		const id = decodeURIComponent(location.hash.slice(1));
@@ -15995,10 +15995,10 @@ const { window: window_1 } = globals;
 const ImageViewer_svelte_file = "src\\components\\utils\\svelte-zoom\\ImageViewer.svelte";
 
 function ImageViewer_svelte_add_css(target) {
-	append_styles(target, "svelte-ppeldr", ".container.svelte-ppeldr{position:fixed;inset:0;width:100%;height:100%;margin:0 !important;z-index:100;overflow:hidden;background:var(--accent-light);touch-action:none;overscroll-behavior:contain;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:zoom-in}.container.zoomed.svelte-ppeldr{cursor:grab}.container.zoomed.svelte-ppeldr:active{cursor:grabbing}.media.svelte-ppeldr{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;transform-origin:0 0;pointer-events:none;-webkit-user-drag:none}.smooth.svelte-ppeldr{transition:transform 0.2s ease}.close-button.svelte-ppeldr{z-index:1;position:absolute;top:env(safe-area-inset-top, 0px);right:1rem;padding:0;border:0;background:var(--accent-light);cursor:pointer;line-height:0}.close-button.svelte-ppeldr:hover{filter:invert(1)}.close-button.svelte-ppeldr svg{fill:var(--accent-dark);stroke:var(--accent-dark);aspect-ratio:1/1;width:min(6rem, 18vw)}.hidden.svelte-ppeldr{display:none}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiSW1hZ2VWaWV3ZXIuc3ZlbHRlIiwibWFwcGluZ3MiOiJBQTZOWSx3QkFBYSxTQUN0QixhQUNBLE9BQ0QsYUFBTyxXQUNOLGFBQWEsUUFDZCxLQUNELGdCQUVBLFVBQVMsbUJBQXFDLGNBRXJDLENBQUksSUFBRSxvQkFDVCxvQkFDQyxDQUFDLHdCQUNQLDJCQUFPLFlBQ04sU0FFRixnQ0FFQSxPQUFTLGVBQ3VDLG1DQUMvQyxTQUNELHFCQUdDLFNBQWEsY0FDWCxNQUNGLFFBQ0EsS0FBUSxPQUNSLENBQU0sSUFBSSxXQUNGLENBQUUsT0FBTSxDQUNqQixxQkFFQSxjQUFhLHVCQUNGLDJCQUdULFdBQ0Qsb0JBQ0QsNkJBR0EsT0FBTSxDQUFJLENBQUMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiSW1hZ2VWaWV3ZXIuc3ZlbHRlIl19 */");
+	append_styles(target, "svelte-ppeldr", ".container.svelte-ppeldr{position:fixed;inset:0;width:100%;height:100%;margin:0 !important;z-index:100;overflow:hidden;background:var(--accent-light);touch-action:none;overscroll-behavior:contain;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:zoom-in}.container.zoomed.svelte-ppeldr{cursor:grab}.container.zoomed.svelte-ppeldr:active{cursor:grabbing}.media.svelte-ppeldr{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;transform-origin:0 0;pointer-events:none;-webkit-user-drag:none}.smooth.svelte-ppeldr{transition:transform 0.2s ease}.close-button.svelte-ppeldr{z-index:1;position:absolute;top:env(safe-area-inset-top, 0px);right:1rem;padding:0;border:0;background:var(--accent-light);cursor:pointer;line-height:0}.close-button.svelte-ppeldr:hover{filter:invert(1)}.close-button.svelte-ppeldr svg{fill:var(--accent-dark);stroke:var(--accent-dark);aspect-ratio:1/1;width:min(6rem, 18vw)}.hidden.svelte-ppeldr{display:none}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiSW1hZ2VWaWV3ZXIuc3ZlbHRlIiwibWFwcGluZ3MiOiJBQXdPWSx3QkFBYSxTQUN0QixhQUNBLE9BQ0QsYUFBTyxXQUNOLGFBQWEsUUFDZCxLQUNELGdCQUVBLFVBQVMsbUJBQXFDLGNBRXJDLENBQUksSUFBRSxvQkFDVCxvQkFDQyxDQUFDLHdCQUNQLDJCQUFPLFlBQ04sU0FFRixnQ0FFQSxPQUFTLGVBQ3VDLG1DQUMvQyxTQUNELHFCQUdDLFNBQWEsY0FDWCxNQUNGLFFBQ0EsS0FBUSxPQUNSLENBQU0sSUFBSSxXQUNGLENBQUUsT0FBTSxDQUNqQixxQkFFQSxjQUFhLHVCQUNGLDJCQUdULFdBQ0Qsb0JBQ0QsNkJBR0EsT0FBTSxDQUFJLENBQUMiLCJuYW1lcyI6W10sInNvdXJjZXMiOlsiSW1hZ2VWaWV3ZXIuc3ZlbHRlIl19 */");
 }
 
-// (290:1) {#if opened}
+// (302:1) {#if opened}
 function ImageViewer_svelte_create_if_block(ctx) {
 	let previous_key = /*src*/ ctx[1];
 	let key_block_anchor;
@@ -16036,14 +16036,14 @@ function ImageViewer_svelte_create_if_block(ctx) {
 		block,
 		id: ImageViewer_svelte_create_if_block.name,
 		type: "if",
-		source: "(290:1) {#if opened}",
+		source: "(302:1) {#if opened}",
 		ctx
 	});
 
 	return block;
 }
 
-// (304:3) {:else}
+// (316:3) {:else}
 function ImageViewer_svelte_create_else_block(ctx) {
 	let img;
 	let img_src_value;
@@ -16059,7 +16059,7 @@ function ImageViewer_svelte_create_else_block(ctx) {
 			attr_dev(img, "draggable", "false");
 			toggle_class(img, "smooth", /*smooth*/ ctx[6]);
 			set_style(img, "transform", /*transform*/ ctx[8]);
-			add_location(img, ImageViewer_svelte_file, -1, 7766);
+			add_location(img, ImageViewer_svelte_file, -1, 8047);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, img, anchor);
@@ -16102,14 +16102,14 @@ function ImageViewer_svelte_create_else_block(ctx) {
 		block,
 		id: ImageViewer_svelte_create_else_block.name,
 		type: "else",
-		source: "(304:3) {:else}",
+		source: "(316:3) {:else}",
 		ctx
 	});
 
 	return block;
 }
 
-// (292:3) {#if is_video}
+// (304:3) {#if is_video}
 function ImageViewer_svelte_create_if_block_1(ctx) {
 	let video;
 	let video_src_value;
@@ -16127,7 +16127,7 @@ function ImageViewer_svelte_create_if_block_1(ctx) {
 			video.playsInline = true;
 			toggle_class(video, "smooth", /*smooth*/ ctx[6]);
 			set_style(video, "transform", /*transform*/ ctx[8]);
-			add_location(video, ImageViewer_svelte_file, -1, 7565);
+			add_location(video, ImageViewer_svelte_file, -1, 7846);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, video, anchor);
@@ -16166,14 +16166,14 @@ function ImageViewer_svelte_create_if_block_1(ctx) {
 		block,
 		id: ImageViewer_svelte_create_if_block_1.name,
 		type: "if",
-		source: "(292:3) {#if is_video}",
+		source: "(304:3) {#if is_video}",
 		ctx
 	});
 
 	return block;
 }
 
-// (291:2) {#key src}
+// (303:2) {#key src}
 function ImageViewer_svelte_create_key_block(ctx) {
 	let if_block_anchor;
 
@@ -16220,7 +16220,7 @@ function ImageViewer_svelte_create_key_block(ctx) {
 		block,
 		id: ImageViewer_svelte_create_key_block.name,
 		type: "key",
-		source: "(291:2) {#key src}",
+		source: "(303:2) {#key src}",
 		ctx
 	});
 
@@ -16243,11 +16243,11 @@ function ImageViewer_svelte_create_fragment(ctx) {
 			if (if_block) if_block.c();
 			attr_dev(button, "class", "close-button svelte-ppeldr");
 			attr_dev(button, "aria-label", "close");
-			add_location(button, ImageViewer_svelte_file, -1, 7374);
+			add_location(button, ImageViewer_svelte_file, -1, 7655);
 			attr_dev(div, "class", "container svelte-ppeldr");
 			toggle_class(div, "hidden", !/*opened*/ ctx[5]);
 			toggle_class(div, "zoomed", /*s*/ ctx[2] > 1.01);
-			add_location(div, ImageViewer_svelte_file, -1, 7126);
+			add_location(div, ImageViewer_svelte_file, -1, 7407);
 		},
 		l: function claim(nodes) {
 			throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
@@ -16325,12 +16325,6 @@ function ImageViewer_svelte_create_fragment(ctx) {
 
 const DOUBLE_TAP_MS = 300;
 const TAP_SLOP = 8;
-
-function lock_scroll(lock) {
-	document.documentElement.style.overflow = lock ? 'hidden' : '';
-	document.body.style.overflow = lock ? 'hidden' : '';
-}
-
 const pointerdown_handler = e => e.stopPropagation();
 
 function ImageViewer_svelte_instance($$self, $$props, $$invalidate) {
@@ -16371,6 +16365,22 @@ function ImageViewer_svelte_instance($$self, $$props, $$invalidate) {
 
 	function onKey(e) {
 		if (opened && e.key === 'Escape') close();
+	}
+
+	let saved_scroll = 0;
+	let scroll_locked = false;
+
+	function lock_scroll(lock) {
+		if (lock === scroll_locked) return;
+		scroll_locked = lock;
+
+		if (lock) {
+			saved_scroll = window.scrollY;
+			document.documentElement.style.overflow = 'hidden';
+		} else {
+			document.documentElement.style.overflow = '';
+			if (window.scrollY !== saved_scroll) window.scrollTo(0, saved_scroll);
+		}
 	}
 
 	function onLoad() {
@@ -16614,6 +16624,8 @@ function ImageViewer_svelte_instance($$self, $$props, $$invalidate) {
 		open_image,
 		close,
 		onKey,
+		saved_scroll,
+		scroll_locked,
 		lock_scroll,
 		onLoad,
 		box,
@@ -16652,6 +16664,8 @@ function ImageViewer_svelte_instance($$self, $$props, $$invalidate) {
 		if ('y' in $$props) $$invalidate(19, y = $$props.y);
 		if ('smooth' in $$props) $$invalidate(6, smooth = $$props.smooth);
 		if ('natural' in $$props) natural = $$props.natural;
+		if ('saved_scroll' in $$props) saved_scroll = $$props.saved_scroll;
+		if ('scroll_locked' in $$props) scroll_locked = $$props.scroll_locked;
 		if ('pinch_dist' in $$props) pinch_dist = $$props.pinch_dist;
 		if ('pinch_mid' in $$props) pinch_mid = $$props.pinch_mid;
 		if ('down_at' in $$props) down_at = $$props.down_at;
@@ -16752,17 +16766,17 @@ const { Error: artPage_svelte_Error_1, Object: artPage_svelte_Object_1 } = globa
 const artPage_svelte_file = "src\\components\\artPage.svelte";
 
 function artPage_svelte_add_css(target) {
-	append_styles(target, "svelte-q6ahw0", "main.svelte-q6ahw0 *{color:var(--accent-dark);font-family:\"Petrona\";font-weight:400}main.svelte-q6ahw0 *::selection{background:var(--accent-dark);color:var(--accent-light)}.title-row.svelte-q6ahw0.svelte-q6ahw0{margin-left:0;display:flex;align-items:center;gap:1rem}.title-row.svelte-q6ahw0 .title-container.svelte-q6ahw0{flex:1}.dev-only.svelte-q6ahw0.svelte-q6ahw0{font-size:0.85rem;padding:0.1rem 0.5rem;border:1px solid var(--accent-dark);opacity:0.7}.arrange-button.svelte-q6ahw0.svelte-q6ahw0{font:inherit;padding:0.15rem 0.7rem;border:1px dashed var(--accent-dark);background:transparent;cursor:pointer}.arrange-button.svelte-q6ahw0.svelte-q6ahw0:hover{background:var(--accent-dark);color:var(--accent-light)}.title-container.svelte-q6ahw0.svelte-q6ahw0{padding:0.75rem 0.5rem 0.75rem 0.75rem;margin:1.25rem 0 1.25rem 0.25rem;width:auto;cursor:pointer;display:flex;align-items:center}.title-container.svelte-q6ahw0 svg.svelte-q6ahw0{transition:transform 0.1s ease}.title-container.svelte-q6ahw0.svelte-q6ahw0{}@media(hover: hover){.title-container.svelte-q6ahw0.svelte-q6ahw0:hover{background:var(--accent-dark)}.title-container.svelte-q6ahw0:hover .title.svelte-q6ahw0{color:var(--accent-light) !important}.title-container.svelte-q6ahw0:hover svg.svelte-q6ahw0{fill:var(--accent-light) !important}}.title-container.svelte-q6ahw0.svelte-q6ahw0:active{filter:invert(1);background:var(--accent-light)}.title-container.svelte-q6ahw0 .title.svelte-q6ahw0{font-weight:bolder;font-size:2rem}main.svelte-q6ahw0.svelte-q6ahw0{width:100%;max-width:40rem;min-height:100%;height:fit-content;display:flex;flex-direction:column;max-width:var(--main-max-width)}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiYXJ0UGFnZS5zdmVsdGUiLCJtYXBwaW5ncyI6IkFBcUtFLDBCQUNBLENBQUcsaUJBQWtCLENBQUMsWUFBRSxzQkFDZixDQUFDLHNCQUVWLGFBQXVCLFdBQ2hCLGtCQUFrQixDQUFHLE1BQzVCLENBQUssSUFBQyxjQUFpQixDQUN4Qix1Q0FJTyxZQUNBLFVBQ04sQ0FBTSxnQkFDRSxDQUFHLE9BQ1osUUFFQSx5QkFFRSxDQUFHLDhCQUFFLE1BQ0wsdUNBR0MsQ0FDSCxrQkFFQyxPQUFFLE9BQWEsUUFLaEIsTUFBSSxlQUFvQixlQUN4QixPQUFJLElBRUosNENBRWdFLEtBQy9ELENBQUksZUFDSCxRQUFTLE9BQUcsT0FDWixJQUFLLE9BQU0sS0FBTSxhQUFZLFlBQTZDLG1CQUMxRSxvREFFQyxNQUFPLFdBQ1AsS0FBTSxhQUFVLFFBQ2pCLGdFQUdBLFFBQ0MsQ0FBTyxPQUFJLHdCQUNkLGlDQUVBLE1BQVMsV0FDUixnQkFDQSxLQUFTLENBQ1Ysa0JBRUEsK0JBQ2EsNkJBQ1gsQ0FBTSxTQUFRLHVEQUVSLGdCQUdZLEtBQUksOENBQ1QsTUFBTSxDQUNwQixVQUFVLEtBQUcsYUFBZSxFQUU3QiwwREFHQSxLQUFPLENBQUksSUFBRyxjQUFjLFlBRTVCLCtCQUNDLE1BQWlCLG1CQUNqQixLQUFNLElBQUksY0FBVSwwREFHbEIsY0FDRCxxQkFBRSxLQUFRLDhDQUdMLHNCQUNOLG1CQUVELFNBQVUsQ0FBRyxJQUNkIiwibmFtZXMiOltdLCJzb3VyY2VzIjpbImFydFBhZ2Uuc3ZlbHRlIl19 */");
+	append_styles(target, "svelte-sdtu2c", "main.svelte-sdtu2c *{color:var(--accent-dark);font-family:\"Petrona\";font-weight:400}main.svelte-sdtu2c *::selection{background:var(--accent-dark);color:var(--accent-light)}.title-row.svelte-sdtu2c.svelte-sdtu2c{margin-left:0;display:flex;align-items:center;gap:1rem}.title-row.svelte-sdtu2c .title-container.svelte-sdtu2c{flex:1}.dev-only.svelte-sdtu2c.svelte-sdtu2c{font-size:0.85rem;padding:0.1rem 0.5rem;border:1px solid var(--accent-dark);opacity:0.7}.arrange-button.svelte-sdtu2c.svelte-sdtu2c{font:inherit;padding:0.15rem 0.7rem;border:1px dashed var(--accent-dark);background:transparent;cursor:pointer}.arrange-button.svelte-sdtu2c.svelte-sdtu2c:hover{background:var(--accent-dark);color:var(--accent-light)}.title-container.svelte-sdtu2c.svelte-sdtu2c{user-select:none;-webkit-user-select:none;padding:0.75rem 0.5rem 0.75rem 0.75rem;margin:1.25rem 0 1.25rem 0.25rem;width:auto;cursor:pointer;display:flex;align-items:center}.title-container.svelte-sdtu2c svg.svelte-sdtu2c{transition:transform 0.1s ease}.title-container.svelte-sdtu2c.svelte-sdtu2c{}@media(hover: hover){.title-container.svelte-sdtu2c.svelte-sdtu2c:hover{background:var(--accent-dark)}.title-container.svelte-sdtu2c:hover .title.svelte-sdtu2c{color:var(--accent-light) !important}.title-container.svelte-sdtu2c:hover svg.svelte-sdtu2c{fill:var(--accent-light) !important}}.title-container.svelte-sdtu2c.svelte-sdtu2c:active{filter:invert(1);background:var(--accent-light)}.title-container.svelte-sdtu2c .title.svelte-sdtu2c{font-weight:bolder;font-size:2rem}main.svelte-sdtu2c.svelte-sdtu2c{width:100%;max-width:40rem;min-height:100%;height:fit-content;display:flex;flex-direction:column;max-width:var(--main-max-width)}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiYXJ0UGFnZS5zdmVsdGUiLCJtYXBwaW5ncyI6IkFBNEtFLDBCQUNBLENBQUcsaUJBQWtCLENBQUMsWUFBRSxzQkFDZixDQUFDLHNCQUVWLGFBQXVCLFdBQ2hCLGtCQUFrQixDQUFHLE1BQzVCLENBQUssSUFBQyxjQUFpQixDQUN4Qix1Q0FJTyxZQUNBLFVBQ04sQ0FBTSxnQkFDRSxDQUFHLE9BQ1osUUFFQSx5QkFFRSxDQUFHLDhCQUFFLE1BQ0wsdUNBR0MsQ0FDSCxrQkFFQyxPQUFFLE9BQWEsUUFLaEIsTUFBSSxlQUFvQixlQUN4QixPQUFJLElBRUosNENBRWdFLEtBQy9ELENBQUksZUFDSCxRQUFTLE9BQUcsT0FDWixJQUFLLE9BQU0sS0FBTSxhQUFZLFlBQTZDLG1CQUMxRSxvREFFQyxNQUFPLFdBQ1AsS0FBTSxhQUFVLFFBQ2pCLGdFQUdBLFlBQ0QseUJBQWEsTUFHZCxPQUFTLGVBQWdCLENBQVMsc0JBQ2pDLGtCQUF1QixjQUN2QixLQUFTLENBQ1YsZUFFQSxPQUFLLEtBQVUsWUFDTCxzQ0FFRCxDQUFFLGlCQUFFLFdBQ1AsQ0FBRSxTQUFLLEtBQVMsQ0FBQyxpREFFVCxRQUdiLFFBQVUsS0FBRyxDQUFLLDZDQUNOLE9BQ2IsNkJBR0EsQ0FFQSw4QkFBaUIsTUFBRSxzQkFDbEIsd0JBQWlCLDJDQUVKLE1BQUUsdUJBQ2QsS0FBRyx3RUFFTSxPQUFDLE9BRVYscUJBQ0ssb0JBQ1AsQ0FFQSw4QkFBZSxxQkFBRyxDQUNqQixXQUFNLHNCQUVSIiwibmFtZXMiOltdLCJzb3VyY2VzIjpbImFydFBhZ2Uuc3ZlbHRlIl19 */");
 }
 
 function artPage_svelte_get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[29] = list[i];
-	child_ctx[31] = i;
+	child_ctx[32] = list[i];
+	child_ctx[34] = i;
 	return child_ctx;
 }
 
-// (283:3) {#if DEV_ONLY_SECTIONS.includes(image_cat_names[i])}
+// (291:3) {#if DEV_ONLY_SECTIONS.includes(image_cat_names[i])}
 function artPage_svelte_create_if_block_2(ctx) {
 	let span;
 
@@ -16770,9 +16784,9 @@ function artPage_svelte_create_if_block_2(ctx) {
 		c: function create() {
 			span = dom_element("span");
 			span.textContent = "dev only";
-			attr_dev(span, "class", "dev-only svelte-q6ahw0");
+			attr_dev(span, "class", "dev-only svelte-sdtu2c");
 			attr_dev(span, "title", "not included in the release build");
-			add_location(span, artPage_svelte_file, -1, 8990);
+			add_location(span, artPage_svelte_file, -1, 9459);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, span, anchor);
@@ -16788,29 +16802,29 @@ function artPage_svelte_create_if_block_2(ctx) {
 		block,
 		id: artPage_svelte_create_if_block_2.name,
 		type: "if",
-		source: "(283:3) {#if DEV_ONLY_SECTIONS.includes(image_cat_names[i])}",
+		source: "(291:3) {#if DEV_ONLY_SECTIONS.includes(image_cat_names[i])}",
 		ctx
 	});
 
 	return block;
 }
 
-// (286:3) {#if arrange_available && arranging !== image_cat_names[i]}
+// (294:3) {#if arrange_available && arranging !== image_cat_names[i]}
 function artPage_svelte_create_if_block_1(ctx) {
 	let button;
 	let mounted;
 	let dispose;
 
 	function click_handler_2() {
-		return /*click_handler_2*/ ctx[19](/*i*/ ctx[31]);
+		return /*click_handler_2*/ ctx[19](/*i*/ ctx[34]);
 	}
 
 	const block = {
 		c: function create() {
 			button = dom_element("button");
 			button.textContent = "arrange";
-			attr_dev(button, "class", "arrange-button svelte-q6ahw0");
-			add_location(button, artPage_svelte_file, -1, 9147);
+			attr_dev(button, "class", "arrange-button svelte-sdtu2c");
+			add_location(button, artPage_svelte_file, -1, 9616);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, button, anchor);
@@ -16837,22 +16851,22 @@ function artPage_svelte_create_if_block_1(ctx) {
 		block,
 		id: artPage_svelte_create_if_block_1.name,
 		type: "if",
-		source: "(286:3) {#if arrange_available && arranging !== image_cat_names[i]}",
+		source: "(294:3) {#if arrange_available && arranging !== image_cat_names[i]}",
 		ctx
 	});
 
 	return block;
 }
 
-// (296:2) {:else}
+// (304:2) {:else}
 function artPage_svelte_create_else_block(ctx) {
 	let gallery;
 	let current;
 
 	gallery = new Gallery_svelte({
 			props: {
-				images: /*image_cat*/ ctx[29].filter(func_2),
-				hidden: /*image_cat_toggled*/ ctx[2][/*i*/ ctx[31]],
+				images: /*image_cat*/ ctx[32].filter(func_2),
+				hidden: /*image_cat_toggled*/ ctx[2][/*i*/ ctx[34]],
 				open_image_callback: /*func_3*/ ctx[22]
 			},
 			$$inline: true
@@ -16868,8 +16882,8 @@ function artPage_svelte_create_else_block(ctx) {
 		},
 		p: function update(ctx, dirty) {
 			const gallery_changes = {};
-			if (dirty[0] & /*image_cats*/ 32) gallery_changes.images = /*image_cat*/ ctx[29].filter(func_2);
-			if (dirty[0] & /*image_cat_toggled*/ 4) gallery_changes.hidden = /*image_cat_toggled*/ ctx[2][/*i*/ ctx[31]];
+			if (dirty[0] & /*image_cats*/ 32) gallery_changes.images = /*image_cat*/ ctx[32].filter(func_2);
+			if (dirty[0] & /*image_cat_toggled*/ 4) gallery_changes.hidden = /*image_cat_toggled*/ ctx[2][/*i*/ ctx[34]];
 			if (dirty[0] & /*image_viewer*/ 1) gallery_changes.open_image_callback = /*func_3*/ ctx[22];
 			gallery.$set(gallery_changes);
 		},
@@ -16891,25 +16905,25 @@ function artPage_svelte_create_else_block(ctx) {
 		block,
 		id: artPage_svelte_create_else_block.name,
 		type: "else",
-		source: "(296:2) {:else}",
+		source: "(304:2) {:else}",
 		ctx
 	});
 
 	return block;
 }
 
-// (290:2) {#if arranging === image_cat_names[i]}
+// (298:2) {#if arranging === image_cat_names[i]}
 function artPage_svelte_create_if_block(ctx) {
 	let arrangegrid;
 	let current;
 
 	function func(...args) {
-		return /*func*/ ctx[20](/*i*/ ctx[31], ...args);
+		return /*func*/ ctx[20](/*i*/ ctx[34], ...args);
 	}
 
 	arrangegrid = new ArrangeGrid_svelte({
 			props: {
-				items: /*image_cat*/ ctx[29],
+				items: /*image_cat*/ ctx[32],
 				save: func,
 				cancel: /*func_1*/ ctx[21]
 			},
@@ -16927,7 +16941,7 @@ function artPage_svelte_create_if_block(ctx) {
 		p: function update(new_ctx, dirty) {
 			ctx = new_ctx;
 			const arrangegrid_changes = {};
-			if (dirty[0] & /*image_cats*/ 32) arrangegrid_changes.items = /*image_cat*/ ctx[29];
+			if (dirty[0] & /*image_cats*/ 32) arrangegrid_changes.items = /*image_cat*/ ctx[32];
 			if (dirty[0] & /*arranging*/ 16) arrangegrid_changes.cancel = /*func_1*/ ctx[21];
 			arrangegrid.$set(arrangegrid_changes);
 		},
@@ -16949,19 +16963,19 @@ function artPage_svelte_create_if_block(ctx) {
 		block,
 		id: artPage_svelte_create_if_block.name,
 		type: "if",
-		source: "(290:2) {#if arranging === image_cat_names[i]}",
+		source: "(298:2) {#if arranging === image_cat_names[i]}",
 		ctx
 	});
 
 	return block;
 }
 
-// (269:1) {#each image_cats as image_cat, i}
+// (277:1) {#each image_cats as image_cat, i}
 function artPage_svelte_create_each_block(ctx) {
 	let div2;
 	let div1;
 	let div0;
-	let t0_value = /*section_label*/ ctx[8](/*image_cat_names*/ ctx[10][/*i*/ ctx[31]]) + "";
+	let t0_value = /*section_label*/ ctx[8](/*image_cat_names*/ ctx[10][/*i*/ ctx[34]]) + "";
 	let t0;
 	let div0_id_value;
 	let t1;
@@ -16969,7 +16983,7 @@ function artPage_svelte_create_each_block(ctx) {
 	let path;
 	let svg_style_value;
 	let t2;
-	let show_if = /*DEV_ONLY_SECTIONS*/ ctx[7].includes(/*image_cat_names*/ ctx[10][/*i*/ ctx[31]]);
+	let show_if = /*DEV_ONLY_SECTIONS*/ ctx[7].includes(/*image_cat_names*/ ctx[10][/*i*/ ctx[34]]);
 	let t3;
 	let t4;
 	let current_block_type_index;
@@ -16980,16 +16994,16 @@ function artPage_svelte_create_each_block(ctx) {
 	let dispose;
 
 	function click_handler_1() {
-		return /*click_handler_1*/ ctx[18](/*i*/ ctx[31]);
+		return /*click_handler_1*/ ctx[18](/*i*/ ctx[34]);
 	}
 
 	let if_block0 = show_if && artPage_svelte_create_if_block_2(ctx);
-	let if_block1 = /*arrange_available*/ ctx[3] && /*arranging*/ ctx[4] !== /*image_cat_names*/ ctx[10][/*i*/ ctx[31]] && artPage_svelte_create_if_block_1(ctx);
+	let if_block1 = /*arrange_available*/ ctx[3] && /*arranging*/ ctx[4] !== /*image_cat_names*/ ctx[10][/*i*/ ctx[34]] && artPage_svelte_create_if_block_1(ctx);
 	const if_block_creators = [artPage_svelte_create_if_block, artPage_svelte_create_else_block];
 	const if_blocks = [];
 
 	function select_block_type(ctx, dirty) {
-		if (/*arranging*/ ctx[4] === /*image_cat_names*/ ctx[10][/*i*/ ctx[31]]) return 0;
+		if (/*arranging*/ ctx[4] === /*image_cat_names*/ ctx[10][/*i*/ ctx[34]]) return 0;
 		return 1;
 	}
 
@@ -17012,26 +17026,26 @@ function artPage_svelte_create_each_block(ctx) {
 			t4 = space();
 			if_block2.c();
 			if_block2_anchor = empty();
-			attr_dev(div0, "class", "title svelte-q6ahw0");
-			attr_dev(div0, "id", div0_id_value = /*section_id*/ ctx[9](/*image_cat_names*/ ctx[10][/*i*/ ctx[31]]));
-			add_location(div0, artPage_svelte_file, -1, 8584);
+			attr_dev(div0, "class", "title svelte-sdtu2c");
+			attr_dev(div0, "id", div0_id_value = /*section_id*/ ctx[9](/*image_cat_names*/ ctx[10][/*i*/ ctx[34]]));
+			add_location(div0, artPage_svelte_file, -1, 9053);
 			attr_dev(path, "d", "M480-360 280-559h400L480-360Z");
-			add_location(path, artPage_svelte_file, -1, 8866);
+			add_location(path, artPage_svelte_file, -1, 9335);
 			attr_dev(svg, "xmlns", "http://www.w3.org/2000/svg");
 			attr_dev(svg, "height", "48");
 			attr_dev(svg, "viewBox", "0 -960 960 960");
 			attr_dev(svg, "width", "48");
 
-			attr_dev(svg, "style", svg_style_value = /*image_cat_toggled*/ ctx[2][/*i*/ ctx[31]]
+			attr_dev(svg, "style", svg_style_value = /*image_cat_toggled*/ ctx[2][/*i*/ ctx[34]]
 			? ""
 			: "transform: scaleY(-1);");
 
-			attr_dev(svg, "class", "svelte-q6ahw0");
-			add_location(svg, artPage_svelte_file, -1, 8696);
-			attr_dev(div1, "class", "title-container svelte-q6ahw0");
-			add_location(div1, artPage_svelte_file, -1, 8488);
-			attr_dev(div2, "class", "title-row svelte-q6ahw0");
-			add_location(div2, artPage_svelte_file, -1, 8365);
+			attr_dev(svg, "class", "svelte-sdtu2c");
+			add_location(svg, artPage_svelte_file, -1, 9165);
+			attr_dev(div1, "class", "title-container svelte-sdtu2c");
+			add_location(div1, artPage_svelte_file, -1, 8957);
+			attr_dev(div2, "class", "title-row svelte-sdtu2c");
+			add_location(div2, artPage_svelte_file, -1, 8834);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, div2, anchor);
@@ -17058,13 +17072,13 @@ function artPage_svelte_create_each_block(ctx) {
 		p: function update(new_ctx, dirty) {
 			ctx = new_ctx;
 
-			if (!current || dirty[0] & /*image_cat_toggled*/ 4 && svg_style_value !== (svg_style_value = /*image_cat_toggled*/ ctx[2][/*i*/ ctx[31]]
+			if (!current || dirty[0] & /*image_cat_toggled*/ 4 && svg_style_value !== (svg_style_value = /*image_cat_toggled*/ ctx[2][/*i*/ ctx[34]]
 			? ""
 			: "transform: scaleY(-1);")) {
 				attr_dev(svg, "style", svg_style_value);
 			}
 
-			if (/*arrange_available*/ ctx[3] && /*arranging*/ ctx[4] !== /*image_cat_names*/ ctx[10][/*i*/ ctx[31]]) {
+			if (/*arrange_available*/ ctx[3] && /*arranging*/ ctx[4] !== /*image_cat_names*/ ctx[10][/*i*/ ctx[34]]) {
 				if (if_block1) {
 					if_block1.p(ctx, dirty);
 				} else {
@@ -17131,7 +17145,7 @@ function artPage_svelte_create_each_block(ctx) {
 		block,
 		id: artPage_svelte_create_each_block.name,
 		type: "each",
-		source: "(269:1) {#each image_cats as image_cat, i}",
+		source: "(277:1) {#each image_cats as image_cat, i}",
 		ctx
 	});
 
@@ -17207,22 +17221,22 @@ function artPage_svelte_create_fragment(ctx) {
 
 			t6 = space();
 			create_component(footer.$$.fragment);
-			attr_dev(div0, "class", "title svelte-q6ahw0");
+			attr_dev(div0, "class", "title svelte-sdtu2c");
 			attr_dev(div0, "id", "audiovisual");
-			add_location(div0, artPage_svelte_file, -1, 7994);
+			add_location(div0, artPage_svelte_file, -1, 8463);
 			attr_dev(path, "d", "M480-360 280-559h400L480-360Z");
-			add_location(path, artPage_svelte_file, -1, 8209);
+			add_location(path, artPage_svelte_file, -1, 8678);
 			attr_dev(svg, "xmlns", "http://www.w3.org/2000/svg");
 			attr_dev(svg, "height", "48");
 			attr_dev(svg, "viewBox", "0 -960 960 960");
 			attr_dev(svg, "width", "48");
 			attr_dev(svg, "style", svg_style_value = /*av_toggled*/ ctx[1] ? "" : "transform: scaleY(-1);");
-			attr_dev(svg, "class", "svelte-q6ahw0");
-			add_location(svg, artPage_svelte_file, -1, 8057);
-			attr_dev(div1, "class", "title-container svelte-q6ahw0");
-			add_location(div1, artPage_svelte_file, -1, 7920);
-			attr_dev(main, "class", "svelte-q6ahw0");
-			add_location(main, artPage_svelte_file, -1, 7747);
+			attr_dev(svg, "class", "svelte-sdtu2c");
+			add_location(svg, artPage_svelte_file, -1, 8526);
+			attr_dev(div1, "class", "title-container svelte-sdtu2c");
+			add_location(div1, artPage_svelte_file, -1, 8389);
+			attr_dev(main, "class", "svelte-sdtu2c");
+			add_location(main, artPage_svelte_file, -1, 8216);
 		},
 		l: function claim(nodes) {
 			throw new artPage_svelte_Error_1("options.hydrate only works if the component was compiled with the `hydratable: true` option");
@@ -17425,6 +17439,20 @@ function artPage_svelte_instance($$self, $$props, $$invalidate) {
 	};
 
 	const DEV_ONLY_SECTIONS = ['generative_mograph'];
+
+	const SECTION_ORDER = [
+		'graphic_design',
+		'generative_mograph',
+		'generative_static',
+		'paintings',
+		'soliloquy variations'
+	];
+
+	const section_rank = folder => {
+		const i = SECTION_ORDER.indexOf(folder);
+		return i < 0 ? SECTION_ORDER.length : i;
+	};
+
 	const IS_RELEASE = "production" === 'production';
 	const section_label = folder => SECTION_LABELS[folder] ?? folder;
 	const section_id = folder => section_label(folder).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -17441,8 +17469,9 @@ function artPage_svelte_instance($$self, $$props, $$invalidate) {
 	const image_cat_toggled = [];
 	let orders = {};
 	let metas = {};
+	const folder_names = Object.keys(image_folders).sort((a, b) => section_rank(a) - section_rank(b) || a.localeCompare(b));
 
-	for (let image_folder_name of Object.keys(image_folders)) {
+	for (let image_folder_name of folder_names) {
 		const resource_folder = image_folders[image_folder_name];
 		if (typeof resource_folder !== "object" || resource_folder["src"]) continue;
 		if (IS_RELEASE && DEV_ONLY_SECTIONS.includes(image_folder_name)) continue;
@@ -17585,6 +17614,8 @@ function artPage_svelte_instance($$self, $$props, $$invalidate) {
 		av_toggled,
 		SECTION_LABELS,
 		DEV_ONLY_SECTIONS,
+		SECTION_ORDER,
+		section_rank,
 		IS_RELEASE,
 		section_label,
 		section_id,
@@ -17595,6 +17626,7 @@ function artPage_svelte_instance($$self, $$props, $$invalidate) {
 		image_cat_toggled,
 		orders,
 		metas,
+		folder_names,
 		apply_order,
 		with_meta,
 		arrange_available,
@@ -17951,39 +17983,46 @@ class ProjectsPage extends SvelteComponentDev {
 const aboutPage_svelte_file = "src\\components\\aboutPage.svelte";
 
 function aboutPage_svelte_add_css(target) {
-	append_styles(target, "svelte-r06pyl", "gbr.svelte-r06pyl.svelte-r06pyl{height:1rem !important;line-height:5rem !important}.description.svelte-r06pyl.svelte-r06pyl{margin-top:3rem;display:flex;flex-direction:column;font-weight:var(--text-font-weight)}.description.svelte-r06pyl a.svelte-r06pyl{font-weight:var(--link-font-weight)}.description.svelte-r06pyl .svelte-r06pyl{font-weight:var(--text-font-weight);font-size:1rem}.description.svelte-r06pyl .strong.svelte-r06pyl{font-weight:var(--link-font-weight)}.description.svelte-r06pyl .section.svelte-r06pyl{font-weight:bolder;font-size:1.4rem;margin-top:3rem;margin-bottom:0.6rem}.works.svelte-r06pyl.svelte-r06pyl{display:grid;grid-template-columns:repeat(2, 1fr);gap:0.8rem;margin:1rem 0}@media(max-width: 30rem){.works.svelte-r06pyl.svelte-r06pyl{grid-template-columns:1fr}}.work.svelte-r06pyl.svelte-r06pyl{display:flex;flex-direction:column;gap:0.3rem;text-decoration:none}.work.svelte-r06pyl img.svelte-r06pyl{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}ul.svelte-r06pyl.svelte-r06pyl{margin:0;padding-left:1.2rem}ul.svelte-r06pyl li.svelte-r06pyl{margin-bottom:0.5rem}.rows.svelte-r06pyl.svelte-r06pyl{display:flex;flex-direction:column;gap:0.8rem}main.svelte-r06pyl.svelte-r06pyl{width:100%;min-height:100%;height:fit-content;display:flex;flex-direction:column;max-width:var(--main-max-width)}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiYWJvdXRQYWdlLnN2ZWx0ZSIsIm1hcHBpbmdzIjoiQUFtQ08sZ0NBQ1AsTUFBTSxpQkFDTixXQUFRLGlCQUdSLHdDQUFhLENBQ2IsVUFBUSxDQUFNLElBQUMsQ0FDZixPQUFNLENBQUssS0FDWCxjQUFlLE9BQU0sQ0FDckIsV0FBVyxDQUFJLElBQUMsa0JBQXFCLENBQ3JDLENBQ0EsMEJBQVEsaUJBQ1IsV0FBVSx3QkFDVixDQUNBLDBCQUFPLGdCQUNQLFdBQVUsS0FBUyxrQkFBa0IsQ0FBQyxDQUN0QyxTQUFRLE1BRVIsMEJBQVEsQ0FBSyxxQkFBRSxDQUNmLFdBQU0sd0JBQ04sQ0FDQSwwQkFBVSx1QkFBWSxDQUN0QixXQUFVLFFBQ1YsU0FBTyx3QkFFUCxhQUFlLE9BQ2YsQ0FFQSxrQ0FBTSxDQUNOLE9BQU8sQ0FBSSxJQUFDLENBQ1oscUJBQXNCLGdCQUN0QixHQUFLLENBQUUsTUFBRyxDQUNWLE1BQU0sQ0FBSSxNQUNWLDBCQUVBLGtDQUFRLENBQ0oscUJBQUUsSUFDTixDQUNBLENBRUEsaUNBQUssY0FFTCxjQUFlLENBQUcsTUFBSSxDQUN0QixHQUFJLENBQUcsTUFBTSxDQUNiLGVBQU0sS0FDTixDQUNBLG1CQUFLLGtCQUFJLENBQ1QsS0FBTyxNQUNQLFlBQUssTUFDSCxVQUFLLE9BQ0wsT0FBTyxDQUFFLEtBQ1gseUNBSUMsWUFBYSxDQUFFLE1BRWYsQ0FFQSxpQ0FBTSxjQUNJLHlDQUdQLENBQ0gsYUFFQSxjQUFtQyxXQUNqQyx3Q0FHQSxNQUNBLGdCQUNBLFlBQ0Esb0JBQ0Esb0JBQ1UsQ0FBRSxnQkFDWixxQkFBZSIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJhYm91dFBhZ2Uuc3ZlbHRlIl19 */");
+	append_styles(target, "svelte-r06pyl", "gbr.svelte-r06pyl.svelte-r06pyl{height:1rem !important;line-height:5rem !important}.description.svelte-r06pyl.svelte-r06pyl{margin-top:3rem;display:flex;flex-direction:column;font-weight:var(--text-font-weight)}.description.svelte-r06pyl a.svelte-r06pyl{font-weight:var(--link-font-weight)}.description.svelte-r06pyl .svelte-r06pyl{font-weight:var(--text-font-weight);font-size:1rem}.description.svelte-r06pyl .strong.svelte-r06pyl{font-weight:var(--link-font-weight)}.description.svelte-r06pyl .section.svelte-r06pyl{font-weight:bolder;font-size:1.4rem;margin-top:3rem;margin-bottom:0.6rem}.works.svelte-r06pyl.svelte-r06pyl{display:grid;grid-template-columns:repeat(2, 1fr);gap:0.8rem;margin:1rem 0}@media(max-width: 30rem){.works.svelte-r06pyl.svelte-r06pyl{grid-template-columns:1fr}}.work.svelte-r06pyl.svelte-r06pyl{display:flex;flex-direction:column;gap:0.3rem;text-decoration:none}.work.svelte-r06pyl img.svelte-r06pyl{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}ul.svelte-r06pyl.svelte-r06pyl{margin:0;padding-left:1.2rem}ul.svelte-r06pyl li.svelte-r06pyl{margin-bottom:0.5rem}.rows.svelte-r06pyl.svelte-r06pyl{display:flex;flex-direction:column;gap:0.8rem}main.svelte-r06pyl.svelte-r06pyl{width:100%;min-height:100%;height:fit-content;display:flex;flex-direction:column;max-width:var(--main-max-width)}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiYWJvdXRQYWdlLnN2ZWx0ZSIsIm1hcHBpbmdzIjoiQUF5Q2UsK0JBQU0sQ0FDckIsTUFBTSxDQUFJLElBQUMsV0FBYSxDQUN4QixXQUFhLENBQUUsSUFBSSxDQUFDLFVBQ3BCLENBRUEsd0NBQVEsQ0FDUixVQUFVLE1BQ1YsT0FBUSxNQUNSLGNBQU8sUUFDUCxXQUFRLHdCQUNSLENBQ0EsMEJBQVMsQ0FBSSxlQUFFLENBQ2YsV0FBUSx5QkFFUiwwQkFBUSxDQUFLLGNBQUUsQ0FDZixXQUFNLHlCQUNOLFNBQVcsS0FDWCxDQUNBLDBCQUFVLHVCQUNWLFdBQU8seUJBRVAsMEJBQVEsQ0FBSyxzQkFBUyxDQUN0QixXQUFhLENBQUUsTUFBSyxDQUNwQixTQUFXLE9BQVEsQ0FDbkIsVUFBVSxLQUFPLENBQ2pCLGFBQVksQ0FBSyxNQUNqQixDQUVBLGtDQUFNLENBQ04sT0FBUSwyQ0FFUixHQUFJLENBQUcsTUFBTSxDQUNiLE1BQU0sT0FDTixDQUNBLE1BQU0sWUFBUyxLQUFPLEVBQ3RCLGtDQUFNLENBQ0YscUJBQUcsS0FFUCxDQUVBLGlDQUFNLENBQ04sT0FBUyxLQUFLLENBQ2QsY0FBYyxPQUFPLENBQ3JCLEdBQUssQ0FBRSxPQUNQLGVBQUssS0FDTCxDQUNBLG1CQUFHLGtCQUFPLENBQ1IsS0FBSSxzREFJTixDQUlDLHFDQUNHLEVBQUssYUFDRSx5Q0FFUCxDQUNILG9CQUVBLGtDQUVHLFFBQ0EsQ0FBSyxJQUFFLGVBQ0EsUUFDVixVQUVBLGlDQUVFLE1BQ0EsZ0JBQ0EsWUFDQSxvQkFDQSxvQkFDQSxpQkFDQSIsIm5hbWVzIjpbXSwic291cmNlcyI6WyJhYm91dFBhZ2Uuc3ZlbHRlIl19 */");
 }
 
 function aboutPage_svelte_get_each_context(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[4] = list[i][0];
-	child_ctx[5] = list[i][1];
+	child_ctx[5] = list[i][0];
+	child_ctx[6] = list[i][1];
 	return child_ctx;
 }
 
 function aboutPage_svelte_get_each_context_1(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[8] = list[i][0];
-	child_ctx[9] = list[i][1];
-	child_ctx[5] = list[i][2];
+	child_ctx[9] = list[i][0];
+	child_ctx[10] = list[i][1];
+	child_ctx[6] = list[i][2];
 	return child_ctx;
 }
 
 function aboutPage_svelte_get_each_context_2(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[4] = list[i][0];
-	child_ctx[5] = list[i][1];
+	child_ctx[5] = list[i][0];
+	child_ctx[6] = list[i][1];
 	return child_ctx;
 }
 
 function get_each_context_3(ctx, list, i) {
 	const child_ctx = ctx.slice();
-	child_ctx[14] = list[i];
+	child_ctx[15] = list[i];
+	child_ctx[17] = i;
 	return child_ctx;
 }
 
-// (152:4) {#each works as work}
-function create_each_block_3(ctx) {
+function get_each_context_4(ctx, list, i) {
+	const child_ctx = ctx.slice();
+	child_ctx[15] = list[i];
+	return child_ctx;
+}
+
+// (158:4) {#each works as work}
+function create_each_block_4(ctx) {
 	let a;
 	let img;
 	let img_src_value;
@@ -17999,19 +18038,19 @@ function create_each_block_3(ctx) {
 			img = dom_element("img");
 			t0 = space();
 			span = dom_element("span");
-			span.textContent = `${/*work*/ ctx[14].title}`;
+			span.textContent = `${/*work*/ ctx[15].title}`;
 			t2 = space();
-			if (!src_url_equal(img.src, img_src_value = window.LFS_PREPEND + /*work*/ ctx[14].img)) attr_dev(img, "src", img_src_value);
-			attr_dev(img, "alt", img_alt_value = /*work*/ ctx[14].title);
+			if (!src_url_equal(img.src, img_src_value = window.LFS_PREPEND + /*work*/ ctx[15].img)) attr_dev(img, "src", img_src_value);
+			attr_dev(img, "alt", img_alt_value = /*work*/ ctx[15].title);
 			attr_dev(img, "loading", "lazy");
 			attr_dev(img, "class", "svelte-r06pyl");
-			add_location(img, aboutPage_svelte_file, -1, 4244);
+			add_location(img, aboutPage_svelte_file, -1, 4592);
 			attr_dev(span, "class", "svelte-r06pyl");
-			add_location(span, aboutPage_svelte_file, -1, 4326);
+			add_location(span, aboutPage_svelte_file, -1, 4674);
 			attr_dev(a, "class", "work svelte-r06pyl");
-			attr_dev(a, "href", a_href_value = /*work*/ ctx[14].link);
+			attr_dev(a, "href", a_href_value = /*work*/ ctx[15].link);
 			attr_dev(a, "target", "_blank");
-			add_location(a, aboutPage_svelte_file, -1, 4188);
+			add_location(a, aboutPage_svelte_file, -1, 4536);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, a, anchor);
@@ -18030,34 +18069,113 @@ function create_each_block_3(ctx) {
 
 	dispatch_dev("SvelteRegisterBlock", {
 		block,
-		id: create_each_block_3.name,
+		id: create_each_block_4.name,
 		type: "each",
-		source: "(152:4) {#each works as work}",
+		source: "(158:4) {#each works as work}",
 		ctx
 	});
 
 	return block;
 }
 
-// (164:4) {#each events as [name, what]}
+// (167:33) {#if i}
+function aboutPage_svelte_create_if_block(ctx) {
+	let t0;
+	let t1_value = ' ' + "";
+	let t1;
+
+	const block = {
+		c: function create() {
+			t0 = dom_text(" ·");
+			t1 = dom_text(t1_value);
+		},
+		m: function mount(target, anchor) {
+			insert_dev(target, t0, anchor);
+			insert_dev(target, t1, anchor);
+		},
+		d: function destroy(detaching) {
+			if (detaching) {
+				detach_dev(t0);
+				detach_dev(t1);
+			}
+		}
+	};
+
+	dispatch_dev("SvelteRegisterBlock", {
+		block,
+		id: aboutPage_svelte_create_if_block.name,
+		type: "if",
+		source: "(167:33) {#if i}",
+		ctx
+	});
+
+	return block;
+}
+
+// (167:4) {#each more_works as work, i}
+function create_each_block_3(ctx) {
+	let a;
+	let t_value = /*work*/ ctx[15].title + "";
+	let t;
+	let a_href_value;
+	let if_block = /*i*/ ctx[17] && aboutPage_svelte_create_if_block(ctx);
+
+	const block = {
+		c: function create() {
+			if (if_block) if_block.c();
+			a = dom_element("a");
+			t = dom_text(t_value);
+			attr_dev(a, "href", a_href_value = /*work*/ ctx[15].link);
+			attr_dev(a, "target", "_blank");
+			attr_dev(a, "rel", "noopener");
+			attr_dev(a, "class", "svelte-r06pyl");
+			add_location(a, aboutPage_svelte_file, -1, 4808);
+		},
+		m: function mount(target, anchor) {
+			if (if_block) if_block.m(target, anchor);
+			insert_dev(target, a, anchor);
+			append_dev(a, t);
+		},
+		p: utils_noop,
+		d: function destroy(detaching) {
+			if (detaching) {
+				detach_dev(a);
+			}
+
+			if (if_block) if_block.d(detaching);
+		}
+	};
+
+	dispatch_dev("SvelteRegisterBlock", {
+		block,
+		id: create_each_block_3.name,
+		type: "each",
+		source: "(167:4) {#each more_works as work, i}",
+		ctx
+	});
+
+	return block;
+}
+
+// (172:4) {#each events as [name, what]}
 function aboutPage_svelte_create_each_block_2(ctx) {
 	let li;
 	let span;
 	let t1;
-	let t2_value = /*what*/ ctx[5] + "";
+	let t2_value = /*what*/ ctx[6] + "";
 	let t2;
 
 	const block = {
 		c: function create() {
 			li = dom_element("li");
 			span = dom_element("span");
-			span.textContent = `${/*name*/ ctx[4]}`;
+			span.textContent = `${/*name*/ ctx[5]}`;
 			t1 = dom_text(" — ");
 			t2 = dom_text(t2_value);
 			attr_dev(span, "class", "strong svelte-r06pyl");
-			add_location(span, aboutPage_svelte_file, -1, 4577);
+			add_location(span, aboutPage_svelte_file, -1, 5072);
 			attr_dev(li, "class", "svelte-r06pyl");
-			add_location(li, aboutPage_svelte_file, -1, 4573);
+			add_location(li, aboutPage_svelte_file, -1, 5068);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, li, anchor);
@@ -18077,14 +18195,14 @@ function aboutPage_svelte_create_each_block_2(ctx) {
 		block,
 		id: aboutPage_svelte_create_each_block_2.name,
 		type: "each",
-		source: "(164:4) {#each events as [name, what]}",
+		source: "(172:4) {#each events as [name, what]}",
 		ctx
 	});
 
 	return block;
 }
 
-// (170:4) {#each jobs as [place, years, what]}
+// (178:4) {#each jobs as [place, years, what]}
 function aboutPage_svelte_create_each_block_1(ctx) {
 	let div2;
 	let div0;
@@ -18100,24 +18218,24 @@ function aboutPage_svelte_create_each_block_1(ctx) {
 			div2 = dom_element("div");
 			div0 = dom_element("div");
 			span0 = dom_element("span");
-			span0.textContent = `${/*place*/ ctx[8]}`;
+			span0.textContent = `${/*place*/ ctx[9]}`;
 			t1 = space();
 			span1 = dom_element("span");
-			span1.textContent = `${/*years*/ ctx[9]}`;
+			span1.textContent = `${/*years*/ ctx[10]}`;
 			t3 = space();
 			div1 = dom_element("div");
-			div1.textContent = `${/*what*/ ctx[5]}`;
+			div1.textContent = `${/*what*/ ctx[6]}`;
 			t5 = space();
 			attr_dev(span0, "class", "strong svelte-r06pyl");
-			add_location(span0, aboutPage_svelte_file, -1, 4779);
+			add_location(span0, aboutPage_svelte_file, -1, 5274);
 			attr_dev(span1, "class", "muted svelte-r06pyl");
-			add_location(span1, aboutPage_svelte_file, -1, 4815);
+			add_location(span1, aboutPage_svelte_file, -1, 5310);
 			attr_dev(div0, "class", "svelte-r06pyl");
-			add_location(div0, aboutPage_svelte_file, -1, 4774);
+			add_location(div0, aboutPage_svelte_file, -1, 5269);
 			attr_dev(div1, "class", "svelte-r06pyl");
-			add_location(div1, aboutPage_svelte_file, -1, 4862);
+			add_location(div1, aboutPage_svelte_file, -1, 5357);
 			attr_dev(div2, "class", "row svelte-r06pyl");
-			add_location(div2, aboutPage_svelte_file, -1, 4750);
+			add_location(div2, aboutPage_svelte_file, -1, 5245);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, div2, anchor);
@@ -18141,32 +18259,32 @@ function aboutPage_svelte_create_each_block_1(ctx) {
 		block,
 		id: aboutPage_svelte_create_each_block_1.name,
 		type: "each",
-		source: "(170:4) {#each jobs as [place, years, what]}",
+		source: "(178:4) {#each jobs as [place, years, what]}",
 		ctx
 	});
 
 	return block;
 }
 
-// (179:4) {#each skills as [name, what]}
+// (187:4) {#each skills as [name, what]}
 function aboutPage_svelte_create_each_block(ctx) {
 	let li;
 	let span;
 	let t1;
-	let t2_value = /*what*/ ctx[5] + "";
+	let t2_value = /*what*/ ctx[6] + "";
 	let t2;
 
 	const block = {
 		c: function create() {
 			li = dom_element("li");
 			span = dom_element("span");
-			span.textContent = `${/*name*/ ctx[4]}`;
+			span.textContent = `${/*name*/ ctx[5]}`;
 			t1 = dom_text(" — ");
 			t2 = dom_text(t2_value);
 			attr_dev(span, "class", "strong svelte-r06pyl");
-			add_location(span, aboutPage_svelte_file, -1, 5011);
+			add_location(span, aboutPage_svelte_file, -1, 5506);
 			attr_dev(li, "class", "svelte-r06pyl");
-			add_location(li, aboutPage_svelte_file, -1, 5007);
+			add_location(li, aboutPage_svelte_file, -1, 5502);
 		},
 		m: function mount(target, anchor) {
 			insert_dev(target, li, anchor);
@@ -18186,7 +18304,7 @@ function aboutPage_svelte_create_each_block(ctx) {
 		block,
 		id: aboutPage_svelte_create_each_block.name,
 		type: "each",
-		source: "(179:4) {#each skills as [name, what]}",
+		source: "(187:4) {#each skills as [name, what]}",
 		ctx
 	});
 
@@ -18217,45 +18335,55 @@ function aboutPage_svelte_create_fragment(ctx) {
 	let t13;
 	let div5;
 	let t14;
-	let a;
-	let t16;
-	let div6;
-	let t18;
-	let ul0;
+	let t15;
+	let a0;
+	let t17;
+	let a1;
 	let t19;
-	let div7;
+	let div6;
 	let t21;
-	let div8;
+	let ul0;
 	let t22;
-	let div9;
+	let div7;
 	let t24;
-	let ul1;
+	let div8;
 	let t25;
+	let div9;
+	let t27;
+	let ul1;
+	let t28;
 	let footer;
 	let current;
 	bar = new NavBar_svelte({ $$inline: true });
-	let each_value_3 = ensure_array_like_dev(/*works*/ ctx[0]);
+	let each_value_4 = ensure_array_like_dev(/*works*/ ctx[0]);
+	let each_blocks_4 = [];
+
+	for (let i = 0; i < each_value_4.length; i += 1) {
+		each_blocks_4[i] = create_each_block_4(get_each_context_4(ctx, each_value_4, i));
+	}
+
+	let each_value_3 = ensure_array_like_dev(/*more_works*/ ctx[1]);
 	let each_blocks_3 = [];
 
 	for (let i = 0; i < each_value_3.length; i += 1) {
 		each_blocks_3[i] = create_each_block_3(get_each_context_3(ctx, each_value_3, i));
 	}
 
-	let each_value_2 = ensure_array_like_dev(/*events*/ ctx[1]);
+	let each_value_2 = ensure_array_like_dev(/*events*/ ctx[2]);
 	let each_blocks_2 = [];
 
 	for (let i = 0; i < each_value_2.length; i += 1) {
 		each_blocks_2[i] = aboutPage_svelte_create_each_block_2(aboutPage_svelte_get_each_context_2(ctx, each_value_2, i));
 	}
 
-	let each_value_1 = ensure_array_like_dev(/*jobs*/ ctx[2]);
+	let each_value_1 = ensure_array_like_dev(/*jobs*/ ctx[3]);
 	let each_blocks_1 = [];
 
 	for (let i = 0; i < each_value_1.length; i += 1) {
 		each_blocks_1[i] = aboutPage_svelte_create_each_block_1(aboutPage_svelte_get_each_context_1(ctx, each_value_1, i));
 	}
 
-	let each_value = ensure_array_like_dev(/*skills*/ ctx[3]);
+	let each_value = ensure_array_like_dev(/*skills*/ ctx[4]);
 	let each_blocks = [];
 
 	for (let i = 0; i < each_value.length; i += 1) {
@@ -18292,86 +18420,98 @@ function aboutPage_svelte_create_fragment(ctx) {
 			t12 = space();
 			div4 = dom_element("div");
 
-			for (let i = 0; i < each_blocks_3.length; i += 1) {
-				each_blocks_3[i].c();
+			for (let i = 0; i < each_blocks_4.length; i += 1) {
+				each_blocks_4[i].c();
 			}
 
 			t13 = space();
 			div5 = dom_element("div");
-			t14 = dom_text("Also: Anticlair · Anodyne · Zyan · Radiomix — ");
-			a = dom_element("a");
-			a.textContent = "static artworks";
-			t16 = space();
+			t14 = dom_text("Also:\n\t\t\t\t");
+
+			for (let i = 0; i < each_blocks_3.length; i += 1) {
+				each_blocks_3[i].c();
+			}
+
+			t15 = dom_text("\n\t\t\t\t— ");
+			a0 = dom_element("a");
+			a0.textContent = "all audiovisual";
+			t17 = dom_text(" · ");
+			a1 = dom_element("a");
+			a1.textContent = "static artworks";
+			t19 = space();
 			div6 = dom_element("div");
 			div6.textContent = "Events";
-			t18 = space();
+			t21 = space();
 			ul0 = dom_element("ul");
 
 			for (let i = 0; i < each_blocks_2.length; i += 1) {
 				each_blocks_2[i].c();
 			}
 
-			t19 = space();
+			t22 = space();
 			div7 = dom_element("div");
 			div7.textContent = "Work";
-			t21 = space();
+			t24 = space();
 			div8 = dom_element("div");
 
 			for (let i = 0; i < each_blocks_1.length; i += 1) {
 				each_blocks_1[i].c();
 			}
 
-			t22 = space();
+			t25 = space();
 			div9 = dom_element("div");
 			div9.textContent = "Tools & skills";
-			t24 = space();
+			t27 = space();
 			ul1 = dom_element("ul");
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
 				each_blocks[i].c();
 			}
 
-			t25 = space();
+			t28 = space();
 			create_component(footer.$$.fragment);
 			attr_dev(div0, "class", "svelte-r06pyl");
-			add_location(div0, aboutPage_svelte_file, 119, 1, 3432);
+			add_location(div0, aboutPage_svelte_file, -1, 3780);
 			attr_dev(wbr, "class", "svelte-r06pyl");
-			add_location(wbr, aboutPage_svelte_file, -1, 3496);
+			add_location(wbr, aboutPage_svelte_file, 130, 1, 3844);
 			attr_dev(p0, "class", "svelte-r06pyl");
-			add_location(p0, aboutPage_svelte_file, 125, 2, 3517);
+			add_location(p0, aboutPage_svelte_file, 132, 2, 3865);
 			attr_dev(gbr, "class", "svelte-r06pyl");
-			add_location(gbr, aboutPage_svelte_file, 128, 1, 3566);
+			add_location(gbr, aboutPage_svelte_file, 135, 2, 3914);
 			attr_dev(p1, "class", "svelte-r06pyl");
-			add_location(p1, aboutPage_svelte_file, 129, 2, 3577);
+			add_location(p1, aboutPage_svelte_file, 136, 2, 3925);
 			attr_dev(div1, "class", "svelte-r06pyl");
-			add_location(div1, aboutPage_svelte_file, -1, 3507);
+			add_location(div1, aboutPage_svelte_file, -1, 3855);
 			attr_dev(div2, "class", "section svelte-r06pyl");
-			add_location(div2, aboutPage_svelte_file, -1, 4024);
+			add_location(div2, aboutPage_svelte_file, -1, 4372);
 			attr_dev(div3, "class", "muted svelte-r06pyl");
-			add_location(div3, aboutPage_svelte_file, -1, 4081);
+			add_location(div3, aboutPage_svelte_file, -1, 4429);
 			attr_dev(div4, "class", "works svelte-r06pyl");
-			add_location(div4, aboutPage_svelte_file, -1, 4137);
-			attr_dev(a, "href", "/art");
-			attr_dev(a, "class", "svelte-r06pyl");
-			add_location(a, aboutPage_svelte_file, -1, 4443);
+			add_location(div4, aboutPage_svelte_file, -1, 4485);
+			attr_dev(a0, "href", "/art#audiovisual");
+			attr_dev(a0, "class", "svelte-r06pyl");
+			add_location(a0, aboutPage_svelte_file, -1, 4889);
+			attr_dev(a1, "href", "/art");
+			attr_dev(a1, "class", "svelte-r06pyl");
+			add_location(a1, aboutPage_svelte_file, -1, 4938);
 			attr_dev(div5, "class", "svelte-r06pyl");
-			add_location(div5, aboutPage_svelte_file, -1, 4387);
+			add_location(div5, aboutPage_svelte_file, -1, 4735);
 			attr_dev(div6, "class", "section svelte-r06pyl");
-			add_location(div6, aboutPage_svelte_file, -1, 4491);
+			add_location(div6, aboutPage_svelte_file, -1, 4986);
 			attr_dev(ul0, "class", "svelte-r06pyl");
-			add_location(ul0, aboutPage_svelte_file, -1, 4528);
+			add_location(ul0, aboutPage_svelte_file, -1, 5023);
 			attr_dev(div7, "class", "section svelte-r06pyl");
-			add_location(div7, aboutPage_svelte_file, -1, 4650);
+			add_location(div7, aboutPage_svelte_file, -1, 5145);
 			attr_dev(div8, "class", "rows svelte-r06pyl");
-			add_location(div8, aboutPage_svelte_file, -1, 4685);
+			add_location(div8, aboutPage_svelte_file, -1, 5180);
 			attr_dev(div9, "class", "section svelte-r06pyl");
-			add_location(div9, aboutPage_svelte_file, -1, 4917);
+			add_location(div9, aboutPage_svelte_file, -1, 5412);
 			attr_dev(ul1, "class", "svelte-r06pyl");
-			add_location(ul1, aboutPage_svelte_file, -1, 4962);
+			add_location(ul1, aboutPage_svelte_file, -1, 5457);
 			attr_dev(div10, "class", "description svelte-r06pyl");
-			add_location(div10, aboutPage_svelte_file, -1, 3403);
+			add_location(div10, aboutPage_svelte_file, -1, 3751);
 			attr_dev(main, "class", "svelte-r06pyl");
-			add_location(main, aboutPage_svelte_file, -1, 3385);
+			add_location(main, aboutPage_svelte_file, 123, 1, 3733);
 		},
 		l: function claim(nodes) {
 			throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
@@ -18398,19 +18538,29 @@ function aboutPage_svelte_create_fragment(ctx) {
 			append_dev(div10, t12);
 			append_dev(div10, div4);
 
-			for (let i = 0; i < each_blocks_3.length; i += 1) {
-				if (each_blocks_3[i]) {
-					each_blocks_3[i].m(div4, null);
+			for (let i = 0; i < each_blocks_4.length; i += 1) {
+				if (each_blocks_4[i]) {
+					each_blocks_4[i].m(div4, null);
 				}
 			}
 
 			append_dev(div10, t13);
 			append_dev(div10, div5);
 			append_dev(div5, t14);
-			append_dev(div5, a);
-			append_dev(div10, t16);
+
+			for (let i = 0; i < each_blocks_3.length; i += 1) {
+				if (each_blocks_3[i]) {
+					each_blocks_3[i].m(div5, null);
+				}
+			}
+
+			append_dev(div5, t15);
+			append_dev(div5, a0);
+			append_dev(div5, t17);
+			append_dev(div5, a1);
+			append_dev(div10, t19);
 			append_dev(div10, div6);
-			append_dev(div10, t18);
+			append_dev(div10, t21);
 			append_dev(div10, ul0);
 
 			for (let i = 0; i < each_blocks_2.length; i += 1) {
@@ -18419,9 +18569,9 @@ function aboutPage_svelte_create_fragment(ctx) {
 				}
 			}
 
-			append_dev(div10, t19);
+			append_dev(div10, t22);
 			append_dev(div10, div7);
-			append_dev(div10, t21);
+			append_dev(div10, t24);
 			append_dev(div10, div8);
 
 			for (let i = 0; i < each_blocks_1.length; i += 1) {
@@ -18430,9 +18580,9 @@ function aboutPage_svelte_create_fragment(ctx) {
 				}
 			}
 
-			append_dev(div10, t22);
+			append_dev(div10, t25);
 			append_dev(div10, div9);
-			append_dev(div10, t24);
+			append_dev(div10, t27);
 			append_dev(div10, ul1);
 
 			for (let i = 0; i < each_blocks.length; i += 1) {
@@ -18441,13 +18591,36 @@ function aboutPage_svelte_create_fragment(ctx) {
 				}
 			}
 
-			append_dev(main, t25);
+			append_dev(main, t28);
 			mount_component(footer, main, null);
 			current = true;
 		},
 		p: function update(ctx, [dirty]) {
 			if (dirty & /*works, window*/ 1) {
-				each_value_3 = ensure_array_like_dev(/*works*/ ctx[0]);
+				each_value_4 = ensure_array_like_dev(/*works*/ ctx[0]);
+				let i;
+
+				for (i = 0; i < each_value_4.length; i += 1) {
+					const child_ctx = get_each_context_4(ctx, each_value_4, i);
+
+					if (each_blocks_4[i]) {
+						each_blocks_4[i].p(child_ctx, dirty);
+					} else {
+						each_blocks_4[i] = create_each_block_4(child_ctx);
+						each_blocks_4[i].c();
+						each_blocks_4[i].m(div4, null);
+					}
+				}
+
+				for (; i < each_blocks_4.length; i += 1) {
+					each_blocks_4[i].d(1);
+				}
+
+				each_blocks_4.length = each_value_4.length;
+			}
+
+			if (dirty & /*more_works*/ 2) {
+				each_value_3 = ensure_array_like_dev(/*more_works*/ ctx[1]);
 				let i;
 
 				for (i = 0; i < each_value_3.length; i += 1) {
@@ -18458,7 +18631,7 @@ function aboutPage_svelte_create_fragment(ctx) {
 					} else {
 						each_blocks_3[i] = create_each_block_3(child_ctx);
 						each_blocks_3[i].c();
-						each_blocks_3[i].m(div4, null);
+						each_blocks_3[i].m(div5, t15);
 					}
 				}
 
@@ -18469,8 +18642,8 @@ function aboutPage_svelte_create_fragment(ctx) {
 				each_blocks_3.length = each_value_3.length;
 			}
 
-			if (dirty & /*events*/ 2) {
-				each_value_2 = ensure_array_like_dev(/*events*/ ctx[1]);
+			if (dirty & /*events*/ 4) {
+				each_value_2 = ensure_array_like_dev(/*events*/ ctx[2]);
 				let i;
 
 				for (i = 0; i < each_value_2.length; i += 1) {
@@ -18492,8 +18665,8 @@ function aboutPage_svelte_create_fragment(ctx) {
 				each_blocks_2.length = each_value_2.length;
 			}
 
-			if (dirty & /*jobs*/ 4) {
-				each_value_1 = ensure_array_like_dev(/*jobs*/ ctx[2]);
+			if (dirty & /*jobs*/ 8) {
+				each_value_1 = ensure_array_like_dev(/*jobs*/ ctx[3]);
 				let i;
 
 				for (i = 0; i < each_value_1.length; i += 1) {
@@ -18515,8 +18688,8 @@ function aboutPage_svelte_create_fragment(ctx) {
 				each_blocks_1.length = each_value_1.length;
 			}
 
-			if (dirty & /*skills*/ 8) {
-				each_value = ensure_array_like_dev(/*skills*/ ctx[3]);
+			if (dirty & /*skills*/ 16) {
+				each_value = ensure_array_like_dev(/*skills*/ ctx[4]);
 				let i;
 
 				for (i = 0; i < each_value.length; i += 1) {
@@ -18555,6 +18728,7 @@ function aboutPage_svelte_create_fragment(ctx) {
 			}
 
 			destroy_component(bar);
+			destroy_each(each_blocks_4, detaching);
 			destroy_each(each_blocks_3, detaching);
 			destroy_each(each_blocks_2, detaching);
 			destroy_each(each_blocks_1, detaching);
@@ -18598,6 +18772,25 @@ function aboutPage_svelte_instance($$self, $$props, $$invalidate) {
 			title: 'soliloquy',
 			img: './about/soliloquy.jpg',
 			link: 'https://www.youtube.com/watch?v=FmZyyCrEeDc'
+		}
+	];
+
+	const more_works = [
+		{
+			title: 'anticlair',
+			link: 'https://www.youtube.com/watch?v=P14bq_HPFG8'
+		},
+		{
+			title: 'anodyne',
+			link: 'https://www.youtube.com/watch?v=gCT8sdx1KFU'
+		},
+		{
+			title: 'vestige',
+			link: 'https://www.youtube.com/watch?v=nUQ-aP4SkDQ'
+		},
+		{
+			title: 'noctilucentia',
+			link: 'https://www.youtube.com/watch?v=fjq7kI2zVVQ'
 		}
 	];
 
@@ -18648,8 +18841,17 @@ function aboutPage_svelte_instance($$self, $$props, $$invalidate) {
 		if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console.warn(`<AboutPage> was created with unknown prop '${key}'`);
 	});
 
-	$$self.$capture_state = () => ({ Bar: NavBar_svelte, Footer: Footer_svelte, works, events, jobs, skills });
-	return [works, events, jobs, skills];
+	$$self.$capture_state = () => ({
+		Bar: NavBar_svelte,
+		Footer: Footer_svelte,
+		works,
+		more_works,
+		events,
+		jobs,
+		skills
+	});
+
+	return [works, more_works, events, jobs, skills];
 }
 
 class AboutPage extends SvelteComponentDev {
